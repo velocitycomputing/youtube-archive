@@ -5,13 +5,13 @@ title: How Does Such A Good Guitar Sound SO BAD.
 channel: Robert Baker
 url: "https://www.youtube.com/watch?v=oMerJsxbMnA"
 watched_date: "2026-11-22"
-watched_at: "2026-11-22T23:58:25Z"
+watched_at: "2026-11-22T23:58:16Z"
 watch_count: 1
 duration_seconds: 2310
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 95
+history_label: Nov 22
+history_order: 104
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

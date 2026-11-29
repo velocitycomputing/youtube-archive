@@ -5,13 +5,13 @@ title: No. Capitalism 2.0 Is Coming.
 channel: David Shapiro
 url: "https://www.youtube.com/watch?v=EagFtaET0vE"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:59:50Z"
+watched_at: "2026-11-27T23:59:40Z"
 watch_count: 1
 duration_seconds: 888
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 10
+history_label: Friday
+history_order: 20
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: borderline
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: borderline
+status: new
+routed_to: null
 ---
 
 ## Summary

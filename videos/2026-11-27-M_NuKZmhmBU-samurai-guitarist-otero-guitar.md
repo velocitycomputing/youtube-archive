@@ -5,13 +5,13 @@ title: Samurai Guitarist Otero Guitar Deep Dive
 channel: Phillip McKnight
 url: "https://www.youtube.com/watch?v=M_NuKZmhmBU"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:59:53Z"
+watched_at: "2026-11-27T23:59:43Z"
 watch_count: 1
 duration_seconds: 931
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 7
+history_label: Friday
+history_order: 17
 watched_at_precision: date-from-history-label
 watched_percent: 79
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

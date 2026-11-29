@@ -5,13 +5,13 @@ title: Tech Job Postings Plunge 44% in Seattle as Economy Crashes - Tech Jobs ar
 channel: Eli the Computer Guy
 url: "https://www.youtube.com/watch?v=YpWgJrxkSTQ"
 watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:59:58Z"
+watched_at: "2026-11-28T23:59:48Z"
 watch_count: 1
 duration_seconds: 1567
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 2
+history_label: Yesterday
+history_order: 12
 watched_at_precision: date-from-history-label
 watched_percent: 11
 estimated_watched_seconds: 172

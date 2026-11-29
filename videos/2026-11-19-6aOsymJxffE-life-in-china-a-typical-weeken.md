@@ -5,13 +5,13 @@ title: Life in China 🇨🇳 A Typical Weekend in a Chinese Family
 channel: Abo in China
 url: "https://www.youtube.com/watch?v=6aOsymJxffE"
 watched_date: "2026-11-19"
-watched_at: "2026-11-19T23:57:25Z"
+watched_at: "2026-11-19T23:57:16Z"
 watch_count: 1
 duration_seconds: 1297
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 19
-history_order: 155
+history_order: 164
 watched_at_precision: date-from-history-label
 watched_percent: 36
 estimated_watched_seconds: null
