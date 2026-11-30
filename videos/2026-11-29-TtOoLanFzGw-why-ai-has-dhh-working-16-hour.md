@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:bD2BeX7jooY"
-video_id: bD2BeX7jooY
-title: "it's over."
-channel: samuraiguitarist
-url: "https://www.youtube.com/watch?v=bD2BeX7jooY"
-watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:59:42Z"
+record_id: "youtube:TtOoLanFzGw"
+video_id: TtOoLanFzGw
+title: Why AI Has DHH Working 16-Hour Days
+channel: a16z
+url: "https://www.youtube.com/watch?v=TtOoLanFzGw"
+watched_date: "2026-11-29"
+watched_at: "2026-11-29T23:59:40Z"
 watch_count: 1
-duration_seconds: 738
+duration_seconds: 3136
 source: youtube-history-browser
 added_date: ""
-history_label: Friday
-history_order: 18
+history_label: Yesterday
+history_order: 20
 watched_at_precision: date-from-history-label
-watched_percent: 42
+watched_percent: 10
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

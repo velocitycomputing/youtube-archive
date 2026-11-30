@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:tN-US2Vm6mM"
-video_id: tN-US2Vm6mM
-title: I Promise This Will Be the Best Turkey of Your Life
-channel: ThatDudeCanCook
-url: "https://www.youtube.com/watch?v=tN-US2Vm6mM"
-watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:59:54Z"
+record_id: "youtube:pSWnn-B2OMA"
+video_id: pSWnn-B2OMA
+title: "Watch 50,000 Fans Lose It to Peter Frampton's Guitar 'Speaking' | 1977 Live"
+channel: The Mosh Pit
+url: "https://www.youtube.com/watch?v=pSWnn-B2OMA"
+watched_date: "2026-11-30"
+watched_at: "2026-11-30T23:59:54Z"
 watch_count: 1
-duration_seconds: 1205
+duration_seconds: 1271
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
+history_label: Today
 history_order: 6
 watched_at_precision: date-from-history-label
-watched_percent: 100
+watched_percent: 10
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

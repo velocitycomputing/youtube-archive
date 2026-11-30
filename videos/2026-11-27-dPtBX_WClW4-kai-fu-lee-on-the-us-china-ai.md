@@ -5,13 +5,13 @@ title: Kai-Fu Lee on the US-China AI Race, the Quest for AGI, and What Humans St
 channel: Nicholas Thompson
 url: "https://www.youtube.com/watch?v=dPtBX_WClW4"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:59:32Z"
+watched_at: "2026-11-27T23:59:10Z"
 watch_count: 1
 duration_seconds: 3352
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 28
+history_order: 50
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

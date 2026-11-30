@@ -5,13 +5,13 @@ title: The end of the age of globalisation is here
 channel: Vlad Vexler Chat
 url: "https://www.youtube.com/watch?v=iqQ7BgGVZsw"
 watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:59:53Z"
+watched_at: "2026-11-28T23:59:29Z"
 watch_count: 1
 duration_seconds: 1200
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 7
+history_label: Saturday
+history_order: 31
 watched_at_precision: date-from-history-label
 watched_percent: 27
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: borderline
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: borderline
+status: new
+routed_to: null
 ---
 
 ## Summary

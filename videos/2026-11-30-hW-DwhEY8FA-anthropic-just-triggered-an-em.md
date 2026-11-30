@@ -1,0 +1,40 @@
+---
+record_id: "youtube:hW-DwhEY8FA"
+video_id: hW-DwhEY8FA
+title: Anthropic just triggered an EMERGENCY panel...
+channel: Wes Roth
+url: "https://www.youtube.com/watch?v=hW-DwhEY8FA"
+watched_date: "2026-11-30"
+watched_at: "2026-11-30T23:59:56Z"
+watch_count: 1
+duration_seconds: 1319
+source: youtube-history-browser
+added_date: ""
+history_label: Today
+history_order: 4
+watched_at_precision: date-from-history-label
+watched_percent: 10
+estimated_watched_seconds: null
+transcript_status: pending
+transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
+analysis_mode: health
+summary_source: none
+model_source: none
+summary_status: pending
+item_status: pending
+wealth_eligible: false
+summary_model: ""
+tagging_model: ""
+proposed_tags: []
+proposed_entities: []
+status: new
+routed_to: null
+---
+
+## Summary
+
+_Summary pending: the summarizer has not produced a summary for this video yet; a later run will replace this line._
+
+## Transcript
+
+(transcript not available)

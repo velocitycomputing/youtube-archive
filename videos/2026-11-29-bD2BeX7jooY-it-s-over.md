@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:pPeXYm89PLA"
-video_id: pPeXYm89PLA
-title: "Give Me 11 Minutes and You'll Never Feel Lost On The Fretboard Again"
-channel: Daniel Seriff
-url: "https://www.youtube.com/watch?v=pPeXYm89PLA"
-watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:59:26Z"
+record_id: "youtube:bD2BeX7jooY"
+video_id: bD2BeX7jooY
+title: "it's over."
+channel: samuraiguitarist
+url: "https://www.youtube.com/watch?v=bD2BeX7jooY"
+watched_date: "2026-11-29"
+watched_at: "2026-11-29T23:59:44Z"
 watch_count: 1
-duration_seconds: 706
+duration_seconds: 738
 source: youtube-history-browser
 added_date: ""
-history_label: Friday
-history_order: 34
+history_label: Yesterday
+history_order: 16
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
