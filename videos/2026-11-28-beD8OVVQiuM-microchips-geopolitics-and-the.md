@@ -5,13 +5,13 @@ title: Microchips, Geopolitics, and the Limits of AI
 channel: Geopolitical Futures
 url: "https://www.youtube.com/watch?v=beD8OVVQiuM"
 watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:59:52Z"
+watched_at: "2026-11-28T23:59:28Z"
 watch_count: 1
 duration_seconds: 2083
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 8
+history_label: Saturday
+history_order: 32
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 208

@@ -5,13 +5,13 @@ title: Muslim Imam Throws TANTRUM After Being HUMILIATED by Douglas Murray While
 channel: Healing By Faith
 url: "https://www.youtube.com/watch?v=lXQpetAasuQ"
 watched_date: "2026-11-21"
-watched_at: "2026-11-21T23:57:36Z"
+watched_at: "2026-11-21T23:57:18Z"
 watch_count: 1
 duration_seconds: 1232
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 21
-history_order: 144
+history_order: 162
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 1232

@@ -5,13 +5,13 @@ title: Is Ontology the AI Breakthrough That Actually Threatens Jobs
 channel: TechWithCorey
 url: "https://www.youtube.com/watch?v=upVkmKSH2Ds"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:59:56Z"
+watched_at: "2026-11-29T23:59:31Z"
 watch_count: 1
 duration_seconds: 715
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 4
+history_label: Yesterday
+history_order: 29
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary
