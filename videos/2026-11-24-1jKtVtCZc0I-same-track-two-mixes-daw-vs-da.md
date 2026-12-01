@@ -5,13 +5,13 @@ title: Same Track, Two Mixes (DAW vs DAWless Mix)
 channel: AudioHaze
 url: "https://www.youtube.com/watch?v=1jKtVtCZc0I"
 watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:58:36Z"
+watched_at: "2026-11-24T23:58:28Z"
 watch_count: 1
 duration_seconds: 1109
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 84
+history_label: Nov 24
+history_order: 92
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

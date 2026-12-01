@@ -5,13 +5,13 @@ title: Once You Play Jazz Chords Like THIS, Everything Sounds Better
 channel: Jens Larsen
 url: "https://www.youtube.com/watch?v=Fl-7LMbNC7U"
 watched_date: "2026-11-19"
-watched_at: "2026-11-19T23:57:00Z"
+watched_at: "2026-11-19T23:56:52Z"
 watch_count: 1
 duration_seconds: 637
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 19
-history_order: 180
+history_order: 188
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
