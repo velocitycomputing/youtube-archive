@@ -5,13 +5,13 @@ title: The Real Reason Black Women Are Rated Least Desirable
 channel: Consider Culture
 url: "https://www.youtube.com/watch?v=4RQvQbHWc4M"
 watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:59:25Z"
+watched_at: "2026-11-28T23:59:17Z"
 watch_count: 1
 duration_seconds: 2610
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 35
+history_order: 43
 watched_at_precision: date-from-history-label
 watched_percent: 86
 estimated_watched_seconds: null
