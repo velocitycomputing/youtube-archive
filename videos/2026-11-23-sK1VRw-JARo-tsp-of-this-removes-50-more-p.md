@@ -5,13 +5,13 @@ title: ½ TSP of THIS Removes 50% MORE Plaque Than Toothpaste
 channel: Ben Azadi
 url: "https://www.youtube.com/watch?v=sK1VRw-JARo"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:58:00Z"
+watched_at: "2026-11-23T23:57:43Z"
 watch_count: 1
 duration_seconds: 1101
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 120
+history_order: 137
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 110

@@ -5,13 +5,13 @@ title: OpenAI’s chief economist on the jobs AI will actually create
 channel: Reid Hoffman
 url: "https://www.youtube.com/watch?v=ZBGh-Mw7UV0"
 watched_date: "2026-11-20"
-watched_at: "2026-11-20T23:57:02Z"
+watched_at: "2026-11-20T23:56:45Z"
 watch_count: 1
 duration_seconds: 4395
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 20
-history_order: 178
+history_order: 195
 watched_at_precision: date-from-history-label
 watched_percent: 26
 estimated_watched_seconds: 1143
