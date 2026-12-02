@@ -5,13 +5,13 @@ title: "China's $24 Amazon Amps Are Now Outselling Fender — Here's Why (Black 
 channel: FollowTheGuitar
 url: "https://www.youtube.com/watch?v=ak7g_7LenFk"
 watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:58:41Z"
+watched_at: "2026-11-24T23:58:24Z"
 watch_count: 1
 duration_seconds: 1276
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 24
-history_order: 79
+history_order: 96
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
