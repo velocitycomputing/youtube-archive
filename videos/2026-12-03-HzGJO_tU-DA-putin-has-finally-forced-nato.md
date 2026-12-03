@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:q_3Up2cPk5E"
-video_id: q_3Up2cPk5E
-title: "The terrifying saga of AI agent swarm escaping OpenAI | Daniel Kokotajlo and Lex Fridman"
-channel: Lex Clips
-url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:46Z"
+record_id: "youtube:HzGJO_tU-DA"
+video_id: HzGJO_tU-DA
+title: Putin Has Finally Forced NATO to Do What It Should Have Always Done
+channel: "Pyotr Kurzin | Geopolitics"
+url: "https://www.youtube.com/watch?v=HzGJO_tU-DA"
+watched_date: "2026-12-03"
+watched_at: "2026-12-03T23:59:55Z"
 watch_count: 1
-duration_seconds: 1749
+duration_seconds: 1019
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 14
+history_label: Today
+history_order: 5
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 31
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary

@@ -5,13 +5,13 @@ title: "Ukraine is Doing Something Putin Was Never Prepared For | Robert Pape"
 channel: "Pyotr Kurzin | Geopolitics"
 url: "https://www.youtube.com/watch?v=oFJPi_EkTT4"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:58:38Z"
+watched_at: "2026-11-27T23:58:23Z"
 watch_count: 1
 duration_seconds: 1705
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 82
+history_order: 97
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 170

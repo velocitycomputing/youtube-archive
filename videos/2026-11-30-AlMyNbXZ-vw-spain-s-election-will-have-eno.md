@@ -5,13 +5,13 @@ title: "Spain's Election Will Have Enormous Consequences for Putin, Ukraine & NA
 channel: "Pyotr Kurzin | Geopolitics"
 url: "https://www.youtube.com/watch?v=AlMyNbXZ-vw"
 watched_date: "2026-11-30"
-watched_at: "2026-11-30T23:59:37Z"
+watched_at: "2026-11-30T23:59:22Z"
 watch_count: 1
 duration_seconds: 1212
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 23
+history_order: 38
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 121
