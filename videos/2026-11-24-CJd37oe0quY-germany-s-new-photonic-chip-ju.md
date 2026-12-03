@@ -5,13 +5,13 @@ title: "Germany's NEW Photonic Chip JUST Made NVIDIA & AMD GPUs Look Like a JOKE
 channel: AI Andrew
 url: "https://www.youtube.com/watch?v=CJd37oe0quY"
 watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:58:03Z"
+watched_at: "2026-11-24T23:57:48Z"
 watch_count: 1
 duration_seconds: 2533
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 24
-history_order: 117
+history_order: 132
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

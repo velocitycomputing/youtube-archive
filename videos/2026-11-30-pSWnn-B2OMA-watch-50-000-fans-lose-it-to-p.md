@@ -5,13 +5,13 @@ title: "Watch 50,000 Fans Lose It to Peter Frampton's Guitar 'Speaking' | 1977 L
 channel: The Mosh Pit
 url: "https://www.youtube.com/watch?v=pSWnn-B2OMA"
 watched_date: "2026-11-30"
-watched_at: "2026-11-30T23:59:29Z"
+watched_at: "2026-11-30T23:59:14Z"
 watch_count: 1
 duration_seconds: 1271
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 31
+history_order: 46
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
