@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:69lmLakvDdE"
-video_id: 69lmLakvDdE
-title: "Danger of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
-channel: Lex Fridman
-url: "https://www.youtube.com/watch?v=69lmLakvDdE"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:32Z"
+record_id: "youtube:A8SCmyPbpaI"
+video_id: A8SCmyPbpaI
+title: I Travelled To The Coldest City On The Planet (Yakutsk, Russia)
+channel: Joe Fazer
+url: "https://www.youtube.com/watch?v=A8SCmyPbpaI"
+watched_date: "2026-12-03"
+watched_at: "2026-12-03T23:59:58Z"
 watch_count: 1
-duration_seconds: 13202
+duration_seconds: 987
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 28
+history_label: Yesterday
+history_order: 2
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 11
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

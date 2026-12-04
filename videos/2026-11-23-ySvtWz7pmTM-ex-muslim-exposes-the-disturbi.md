@@ -5,13 +5,13 @@ title: "Ex- Muslim Exposes the Disturbing Truth of Islam’s Growth in USA | Dan
 channel: The Rubin Report
 url: "https://www.youtube.com/watch?v=ySvtWz7pmTM"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:57:20Z"
+watched_at: "2026-11-23T23:57:08Z"
 watch_count: 1
 duration_seconds: 3240
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 160
+history_order: 172
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 324

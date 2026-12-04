@@ -5,13 +5,13 @@ title: Use This Trick For Playing Over Any Chord Changes On Guitar!
 channel: Guthrie Trapp
 url: "https://www.youtube.com/watch?v=tqWdKxPpQU0"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:39Z"
+watched_at: "2026-12-01T23:59:27Z"
 watch_count: 1
 duration_seconds: 1451
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 21
+history_order: 33
 watched_at_precision: date-from-history-label
 watched_percent: 13
 estimated_watched_seconds: null

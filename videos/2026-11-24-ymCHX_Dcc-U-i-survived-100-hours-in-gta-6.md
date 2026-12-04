@@ -5,13 +5,13 @@ title: I Survived 100 Hours In GTA 6
 channel: MrBeast Gaming
 url: "https://www.youtube.com/watch?v=ymCHX_Dcc-U"
 watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:57:43Z"
+watched_at: "2026-11-24T23:57:31Z"
 watch_count: 1
 duration_seconds: 1821
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 24
-history_order: 137
+history_order: 149
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

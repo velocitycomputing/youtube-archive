@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:AgWxAoIdD8g"
-video_id: AgWxAoIdD8g
-title: Anthropic Just Revealed How AI Is Really Taking Jobs
-channel: Arseny Shatokhin
-url: "https://www.youtube.com/watch?v=AgWxAoIdD8g"
-watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:59:47Z"
+record_id: "youtube:gFCMbeFq5qM"
+video_id: gFCMbeFq5qM
+title: This Might Be the Most Underrated Cut of Pork You Can Buy
+channel: Chef Billy Parisi
+url: "https://www.youtube.com/watch?v=gFCMbeFq5qM"
+watched_date: "2026-12-03"
+watched_at: "2026-12-03T23:59:53Z"
 watch_count: 1
-duration_seconds: 726
+duration_seconds: 699
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 13
+history_order: 7
 watched_at_precision: date-from-history-label
-watched_percent: 16
+watched_percent: 100
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary
