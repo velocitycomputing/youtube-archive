@@ -5,13 +5,13 @@ title: AMAZING SOLO!! Mark Knopfler - Telegraph Road - Dijon 2013-06-30 SBD
 channel: qazwsxedc877
 url: "https://www.youtube.com/watch?v=JzsmeO7FZcs"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:59:58Z"
+watched_at: "2026-12-03T23:59:45Z"
 watch_count: 1
 duration_seconds: 949
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 2
+history_label: Yesterday
+history_order: 15
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

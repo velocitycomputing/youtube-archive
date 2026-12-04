@@ -5,13 +5,13 @@ title: "How Chicago's Hottest New Bakery Makes Its Hot Dog Croissant — The Exp
 channel: Eater
 url: "https://www.youtube.com/watch?v=wX5KY-9KdcM"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:57:29Z"
+watched_at: "2026-11-23T23:57:17Z"
 watch_count: 1
 duration_seconds: 991
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 151
+history_order: 163
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,15 +5,15 @@ title: Putin Has Finally Forced NATO to Do What It Should Have Always Done
 channel: "Pyotr Kurzin | Geopolitics"
 url: "https://www.youtube.com/watch?v=HzGJO_tU-DA"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:59:55Z"
+watched_at: "2026-12-03T23:59:42Z"
 watch_count: 1
 duration_seconds: 1019
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 5
+history_label: Yesterday
+history_order: 18
 watched_at_precision: date-from-history-label
-watched_percent: 31
+watched_percent: 38
 estimated_watched_seconds: 316
 transcript_status: fetched
 transcript_content_hash: a5ce239c9238181f70c744b2cd70ed5e22d9233e4fb5a88347354183fed4eb54

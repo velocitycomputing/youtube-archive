@@ -5,13 +5,13 @@ title: How to Follow Your Ear When You Improvise
 channel: Guthrie Trapp
 url: "https://www.youtube.com/watch?v=NkUeSj74Yyk"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:40Z"
+watched_at: "2026-12-01T23:59:28Z"
 watch_count: 1
 duration_seconds: 1171
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 20
+history_order: 32
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

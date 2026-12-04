@@ -5,13 +5,13 @@ title: "The real AI jobs crisis isn't what you think"
 channel: Econoclasts
 url: "https://www.youtube.com/watch?v=q_5BoKHHW5o"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:57:31Z"
+watched_at: "2026-11-23T23:57:19Z"
 watch_count: 1
 duration_seconds: 1312
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 149
+history_order: 161
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 1312

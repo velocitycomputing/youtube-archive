@@ -5,13 +5,13 @@ title: "How a swarm of AI agents escaped OpenAI into the open internet | Daniel 
 channel: Lex Clips
 url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:31Z"
+watched_at: "2026-12-01T23:59:19Z"
 watch_count: 1
 duration_seconds: 1749
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 29
+history_order: 41
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
