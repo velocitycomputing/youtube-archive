@@ -5,13 +5,13 @@ title: "Something ‘deeply suspicious’ is going on behind Trump’s dealings 
 channel: The Trump Report with Maddie Hale
 url: "https://www.youtube.com/watch?v=oQHqwd29O40"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:58:24Z"
+watched_at: "2026-11-27T23:58:18Z"
 watch_count: 1
 duration_seconds: 1401
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 96
+history_order: 102
 watched_at_precision: date-from-history-label
 watched_percent: 43
 estimated_watched_seconds: 602

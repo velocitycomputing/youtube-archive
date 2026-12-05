@@ -5,13 +5,13 @@ title: Build Muscle with Light Weights in HALF the Time (The Myorep Method)
 channel: Dr. Dave Candy - Physical Therapist
 url: "https://www.youtube.com/watch?v=jqPsA4rEICU"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:59:41Z"
+watched_at: "2026-12-02T23:59:36Z"
 watch_count: 1
 duration_seconds: 705
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 19
+history_order: 24
 watched_at_precision: date-from-history-label
 watched_percent: 68
 estimated_watched_seconds: 479

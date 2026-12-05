@@ -5,13 +5,13 @@ title: "The Islamist Threat to Western Democracy [Full Episode]"
 channel: Sam Harris
 url: "https://www.youtube.com/watch?v=EriVSACXuYM"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:57:13Z"
+watched_at: "2026-11-23T23:57:07Z"
 watch_count: 1
 duration_seconds: 6126
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 167
+history_order: 173
 watched_at_precision: date-from-history-label
 watched_percent: 16
 estimated_watched_seconds: 980

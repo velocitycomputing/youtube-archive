@@ -5,13 +5,13 @@ title: How Long It REALLY Takes to Learn a Song on Guitar
 channel: Guillaume (Will) Metz
 url: "https://www.youtube.com/watch?v=kPu3K92gElI"
 watched_date: "2026-11-25"
-watched_at: "2026-11-25T23:58:00Z"
+watched_at: "2026-11-25T23:57:54Z"
 watch_count: 1
 duration_seconds: 1370
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 25
-history_order: 120
+history_order: 126
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
