@@ -5,13 +5,13 @@ title: AI Will Change the World Forever - Tyler Cowen
 channel: Jon Hernández
 url: "https://www.youtube.com/watch?v=luMcHzixR9U"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:58:46Z"
+watched_at: "2026-11-29T23:58:40Z"
 watch_count: 1
 duration_seconds: 4258
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 74
+history_order: 80
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

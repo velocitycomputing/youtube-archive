@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:69lmLakvDdE"
-video_id: 69lmLakvDdE
-title: "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506"
-channel: Lex Fridman
-url: "https://www.youtube.com/watch?v=69lmLakvDdE"
+record_id: "youtube:q_3Up2cPk5E"
+video_id: q_3Up2cPk5E
+title: "The terrifying saga of AI agent swarm escaping OpenAI | Daniel Kokotajlo and Lex Fridman"
+channel: Lex Clips
+url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:20Z"
+watched_at: "2026-12-01T23:59:13Z"
 watch_count: 1
-duration_seconds: 13202
+duration_seconds: 1749
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 40
+history_order: 47
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

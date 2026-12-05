@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:AgWxAoIdD8g"
-video_id: AgWxAoIdD8g
-title: Anthropic Just Revealed How AI Is Really Taking Jobs
-channel: Arseny Shatokhin
-url: "https://www.youtube.com/watch?v=AgWxAoIdD8g"
-watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:59:57Z"
+record_id: "youtube:bqDiJKxevWs"
+video_id: bqDiJKxevWs
+title: Exercise Scientist Critiques Ronnie Coleman
+channel: Renaissance Periodization
+url: "https://www.youtube.com/watch?v=bqDiJKxevWs"
+watched_date: "2026-12-04"
+watched_at: "2026-12-04T23:59:58Z"
 watch_count: 1
-duration_seconds: 726
+duration_seconds: 1209
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 3
+history_order: 2
 watched_at_precision: date-from-history-label
-watched_percent: 16
+watched_percent: 10
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

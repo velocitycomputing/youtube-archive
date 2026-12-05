@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:q_3Up2cPk5E"
-video_id: q_3Up2cPk5E
-title: "How a swarm of AI agents escaped OpenAI into the open internet | Daniel Kokotajlo and Lex Fridman"
-channel: Lex Clips
-url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:19Z"
+record_id: "youtube:AgWxAoIdD8g"
+video_id: AgWxAoIdD8g
+title: Anthropic Just Revealed How AI Is Really Taking Jobs
+channel: Arseny Shatokhin
+url: "https://www.youtube.com/watch?v=AgWxAoIdD8g"
+watched_date: "2026-12-02"
+watched_at: "2026-12-02T23:59:29Z"
 watch_count: 1
-duration_seconds: 1749
+duration_seconds: 726
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 41
+history_label: Wednesday
+history_order: 31
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 16
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
