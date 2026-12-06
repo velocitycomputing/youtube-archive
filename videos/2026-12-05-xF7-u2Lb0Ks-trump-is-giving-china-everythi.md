@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:jD5Imz-rdBQ"
-video_id: jD5Imz-rdBQ
-title: The 6 Habits Keeping You An Intermediate Guitarist
-channel: The Donut Doctor
-url: "https://www.youtube.com/watch?v=jD5Imz-rdBQ"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:16Z"
+record_id: "youtube:xF7-u2Lb0Ks"
+video_id: xF7-u2Lb0Ks
+title: Trump Is Giving China EVERYTHING It Ever Wanted
+channel: "Pyotr Kurzin | Geopolitics"
+url: "https://www.youtube.com/watch?v=xF7-u2Lb0Ks"
+watched_date: "2026-12-05"
+watched_at: "2026-12-05T23:59:56Z"
 watch_count: 1
-duration_seconds: 960
+duration_seconds: 1970
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 44
+history_label: Yesterday
+history_order: 4
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 70
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

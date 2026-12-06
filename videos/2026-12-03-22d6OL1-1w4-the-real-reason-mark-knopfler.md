@@ -5,13 +5,13 @@ title: The Real Reason Mark Knopfler Turned His Back On Dire Straits
 channel: Studio Number Seven
 url: "https://www.youtube.com/watch?v=22d6OL1-1w4"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:59:41Z"
+watched_at: "2026-12-03T23:59:35Z"
 watch_count: 1
 duration_seconds: 724
 source: youtube-history-browser
 added_date: ""
 history_label: Thursday
-history_order: 19
+history_order: 25
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

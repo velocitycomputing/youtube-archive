@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:69lmLakvDdE"
-video_id: 69lmLakvDdE
-title: "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506"
-channel: Lex Fridman
-url: "https://www.youtube.com/watch?v=69lmLakvDdE"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:14Z"
+record_id: "youtube:Dugn51K_6WA"
+video_id: Dugn51K_6WA
+title: "Money and Finance: Crash Course Economics #11"
+channel: CrashCourse
+url: "https://www.youtube.com/watch?v=Dugn51K_6WA"
+watched_date: "2026-12-06"
+watched_at: "2026-12-06T23:59:59Z"
 watch_count: 1
-duration_seconds: 13202
+duration_seconds: 636
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 46
+history_label: Today
+history_order: 1
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 100
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

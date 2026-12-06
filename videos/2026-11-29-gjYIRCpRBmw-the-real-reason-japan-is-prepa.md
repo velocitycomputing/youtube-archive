@@ -5,13 +5,13 @@ title: The REAL Reason Japan Is Preparing For War With China
 channel: The Diary Of A CEO Clips
 url: "https://www.youtube.com/watch?v=gjYIRCpRBmw"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:58:32Z"
+watched_at: "2026-11-29T23:58:27Z"
 watch_count: 1
 duration_seconds: 988
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 88
+history_label: Nov 29
+history_order: 93
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 99
