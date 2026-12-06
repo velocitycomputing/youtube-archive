@@ -5,13 +5,13 @@ title: "The terrifying saga of AI agent swarm escaping OpenAI | Daniel Kokotajlo
 channel: Lex Clips
 url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:13Z"
+watched_at: "2026-12-01T23:59:08Z"
 watch_count: 1
 duration_seconds: 1749
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 47
+history_order: 52
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

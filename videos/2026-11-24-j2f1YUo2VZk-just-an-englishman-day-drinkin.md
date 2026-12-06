@@ -5,13 +5,13 @@ title: Just An Englishman Day Drinking In America’s Drunkest City 🇺🇸
 channel: Wendall
 url: "https://www.youtube.com/watch?v=j2f1YUo2VZk"
 watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:57:47Z"
+watched_at: "2026-11-24T23:57:42Z"
 watch_count: 1
 duration_seconds: 2275
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 24
-history_order: 133
+history_order: 138
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

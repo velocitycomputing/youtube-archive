@@ -5,13 +5,13 @@ title: "One of AI’s most careful thinkers finally sounds the alarm | Paul Chri
 channel: 80,000 Hours
 url: "https://www.youtube.com/watch?v=aRvrREUmm5g"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:58:17Z"
+watched_at: "2026-11-27T23:58:12Z"
 watch_count: 1
 duration_seconds: 7038
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 103
+history_order: 108
 watched_at_precision: date-from-history-label
 watched_percent: 53
 estimated_watched_seconds: null

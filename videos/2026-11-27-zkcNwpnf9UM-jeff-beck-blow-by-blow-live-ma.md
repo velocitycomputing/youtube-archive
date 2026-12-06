@@ -5,13 +5,13 @@ title: Jeff Beck - Blow by Blow Live @ Masonic Theater Detroit 05/09/75
 channel: WhirSound
 url: "https://www.youtube.com/watch?v=zkcNwpnf9UM"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:58:14Z"
+watched_at: "2026-11-27T23:58:09Z"
 watch_count: 1
 duration_seconds: 3271
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 106
+history_order: 111
 watched_at_precision: date-from-history-label
 watched_percent: 57
 estimated_watched_seconds: null

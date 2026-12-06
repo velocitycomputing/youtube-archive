@@ -5,13 +5,13 @@ title: I Went Inside an Anti-Education Jungle Commune
 channel: Zandland™
 url: "https://www.youtube.com/watch?v=om5DcTl2pWA"
 watched_date: "2026-11-22"
-watched_at: "2026-11-22T23:56:49Z"
+watched_at: "2026-11-22T23:56:44Z"
 watch_count: 1
 duration_seconds: 1703
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 22
-history_order: 191
+history_order: 196
 watched_at_precision: date-from-history-label
 watched_percent: 16
 estimated_watched_seconds: null

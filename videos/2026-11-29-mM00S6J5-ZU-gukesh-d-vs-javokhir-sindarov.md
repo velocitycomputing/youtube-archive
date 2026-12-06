@@ -5,13 +5,13 @@ title: "Gukesh D vs Javokhir Sindarov || FIDE World Championship 2026 || GAME 4"
 channel: "agadmator's Chess Channel"
 url: "https://www.youtube.com/watch?v=mM00S6J5-ZU"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:58:34Z"
+watched_at: "2026-11-29T23:58:29Z"
 watch_count: 1
 duration_seconds: 827
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 86
+history_label: Nov 29
+history_order: 91
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
