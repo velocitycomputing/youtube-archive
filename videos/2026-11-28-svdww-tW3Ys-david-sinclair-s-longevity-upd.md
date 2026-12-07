@@ -5,13 +5,13 @@ title: "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cu
 channel: Peter H. Diamandis
 url: "https://www.youtube.com/watch?v=svdww-tW3Ys"
 watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:58:24Z"
+watched_at: "2026-11-28T23:57:54Z"
 watch_count: 1
 duration_seconds: 7406
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 28
-history_order: 96
+history_order: 126
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 741

@@ -1,17 +1,17 @@
 ---
 record_id: "youtube:69lmLakvDdE"
 video_id: 69lmLakvDdE
-title: "Threat of AI Superintelligence | Lex Fridman Podcast #506"
+title: "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506"
 channel: Lex Fridman
 url: "https://www.youtube.com/watch?v=69lmLakvDdE"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:59:09Z"
+watched_date: "2026-12-06"
+watched_at: "2026-12-06T23:59:34Z"
 watch_count: 1
 duration_seconds: 13202
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 51
+history_label: Yesterday
+history_order: 26
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
