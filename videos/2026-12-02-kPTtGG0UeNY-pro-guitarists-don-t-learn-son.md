@@ -5,13 +5,13 @@ title: "Pro Guitarists Don't Learn Songs The Way You Think"
 channel: Rhett Shull
 url: "https://www.youtube.com/watch?v=kPTtGG0UeNY"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:59:27Z"
+watched_at: "2026-12-02T23:58:56Z"
 watch_count: 1
 duration_seconds: 1098
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 33
+history_order: 64
 watched_at_precision: date-from-history-label
 watched_percent: 61
 estimated_watched_seconds: null

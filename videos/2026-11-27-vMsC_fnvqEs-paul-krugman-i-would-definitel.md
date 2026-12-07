@@ -5,13 +5,13 @@ title: "Paul Krugman: \"I Would Definitely Choose Europe Over the United States\
 channel: Silk & Silicon
 url: "https://www.youtube.com/watch?v=vMsC_fnvqEs"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:58:06Z"
+watched_at: "2026-11-27T23:57:36Z"
 watch_count: 1
 duration_seconds: 1457
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 114
+history_order: 144
 watched_at_precision: date-from-history-label
 watched_percent: 63
 estimated_watched_seconds: null

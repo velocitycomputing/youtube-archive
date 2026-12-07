@@ -5,13 +5,13 @@ title: Russia’s Baltic Sea Nightmare is Worse Than We Thought
 channel: Paul Warburg
 url: "https://www.youtube.com/watch?v=0k65sxvxEks"
 watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:57:22Z"
+watched_at: "2026-11-24T23:56:52Z"
 watch_count: 1
 duration_seconds: 1282
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 24
-history_order: 158
+history_order: 188
 watched_at_precision: date-from-history-label
 watched_percent: 18
 estimated_watched_seconds: 231

@@ -5,13 +5,13 @@ title: Anthropic Just Revealed How AI Is Really Taking Jobs
 channel: Arseny Shatokhin
 url: "https://www.youtube.com/watch?v=AgWxAoIdD8g"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:59:23Z"
+watched_at: "2026-12-02T23:58:52Z"
 watch_count: 1
 duration_seconds: 726
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 37
+history_order: 68
 watched_at_precision: date-from-history-label
 watched_percent: 16
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: "The moment that changed Chicago's sound forever"
 channel: Music Mongoose
 url: "https://www.youtube.com/watch?v=tbZtaUoHIZY"
 watched_date: "2026-11-30"
-watched_at: "2026-11-30T23:58:54Z"
+watched_at: "2026-11-30T23:58:24Z"
 watch_count: 1
 duration_seconds: 608
 source: youtube-history-browser
 added_date: ""
-history_label: Monday
-history_order: 66
+history_label: Nov 30
+history_order: 96
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

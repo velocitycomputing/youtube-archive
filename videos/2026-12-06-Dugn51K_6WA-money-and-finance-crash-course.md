@@ -5,13 +5,13 @@ title: "Money and Finance: Crash Course Economics #11"
 channel: CrashCourse
 url: "https://www.youtube.com/watch?v=Dugn51K_6WA"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:59Z"
+watched_at: "2026-12-06T23:59:28Z"
 watch_count: 1
 duration_seconds: 636
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 1
+history_label: Yesterday
+history_order: 32
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 636
