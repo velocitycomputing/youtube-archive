@@ -5,13 +5,13 @@ title: "Ukraine is Unleashing Putin's Worst Nightmare in Crimea | Ben Hodges"
 channel: "Pyotr Kurzin | Geopolitics"
 url: "https://www.youtube.com/watch?v=3yfpMentTu8"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:33Z"
+watched_at: "2026-12-06T23:59:19Z"
 watch_count: 1
 duration_seconds: 2334
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 27
+history_label: Sunday
+history_order: 41
 watched_at_precision: date-from-history-label
 watched_percent: 40
 estimated_watched_seconds: 934

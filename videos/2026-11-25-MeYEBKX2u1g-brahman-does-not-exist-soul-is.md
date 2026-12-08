@@ -5,13 +5,13 @@ title: "Brahman Does Not Exist. Soul Is a Superstition. | Acharya Prashant (Part
 channel: Closer To Truth
 url: "https://www.youtube.com/watch?v=MeYEBKX2u1g"
 watched_date: "2026-11-25"
-watched_at: "2026-11-25T23:57:23Z"
+watched_at: "2026-11-25T23:57:09Z"
 watch_count: 1
 duration_seconds: 7655
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 25
-history_order: 157
+history_order: 171
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

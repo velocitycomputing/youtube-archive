@@ -5,13 +5,13 @@ title: "The NYC Taco Truck Making $10.5 Million A Year | Small Business"
 channel: Insider Food
 url: "https://www.youtube.com/watch?v=7v9TuvkOX9U"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:57:33Z"
+watched_at: "2026-11-27T23:57:19Z"
 watch_count: 1
 duration_seconds: 777
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 147
+history_order: 161
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: Do we need a Power Soak? - Fryette Power Station PS-2A
 channel: Bibl Rocks - Guitars & Gear Show
 url: "https://www.youtube.com/watch?v=-sgG9b8WqFE"
 watched_date: "2026-12-07"
-watched_at: "2026-12-07T23:59:57Z"
+watched_at: "2026-12-07T23:59:43Z"
 watch_count: 1
 duration_seconds: 1163
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 3
+history_label: Yesterday
+history_order: 17
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

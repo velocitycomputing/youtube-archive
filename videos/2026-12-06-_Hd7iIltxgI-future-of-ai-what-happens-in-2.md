@@ -5,13 +5,13 @@ title: "Future of AI: What happens in 2027 and 2028? | Daniel Kokotajlo and Lex 
 channel: Lex Clips
 url: "https://www.youtube.com/watch?v=_Hd7iIltxgI"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:45Z"
+watched_at: "2026-12-06T23:59:31Z"
 watch_count: 1
 duration_seconds: 748
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 15
+history_label: Sunday
+history_order: 29
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

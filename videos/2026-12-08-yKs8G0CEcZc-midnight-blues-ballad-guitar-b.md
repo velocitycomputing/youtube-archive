@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:q_3Up2cPk5E"
-video_id: q_3Up2cPk5E
-title: "How a swarm of AI agents escaped OpenAI and attacked Hugging Face | Daniel Kokotajlo and Lex Fridman"
-channel: Lex Clips
-url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:58:38Z"
+record_id: "youtube:yKs8G0CEcZc"
+video_id: yKs8G0CEcZc
+title: Midnight Blues Ballad Guitar Backing Track Jam in E Minor
+channel: Elevated Jam Tracks
+url: "https://www.youtube.com/watch?v=yKs8G0CEcZc"
+watched_date: "2026-12-08"
+watched_at: "2026-12-08T23:59:55Z"
 watch_count: 1
-duration_seconds: 1749
+duration_seconds: 744
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 82
+history_label: Today
+history_order: 5
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

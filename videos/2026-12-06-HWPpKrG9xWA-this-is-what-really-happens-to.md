@@ -5,13 +5,13 @@ title: "This is What Really Happens to Russia When Putin Loses | Inside Russia"
 channel: "Pyotr Kurzin | Geopolitics"
 url: "https://www.youtube.com/watch?v=HWPpKrG9xWA"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:35Z"
+watched_at: "2026-12-06T23:59:21Z"
 watch_count: 1
 duration_seconds: 2233
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 25
+history_label: Sunday
+history_order: 39
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 223
