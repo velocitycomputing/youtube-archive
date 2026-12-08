@@ -5,13 +5,13 @@ title: Why AI Will Transform the World by 2030
 channel: Versors
 url: "https://www.youtube.com/watch?v=3YAa3klwDPE"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:56:49Z"
+watched_at: "2026-11-23T23:56:48Z"
 watch_count: 1
 duration_seconds: 972
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 191
+history_order: 192
 watched_at_precision: date-from-history-label
 watched_percent: 61
 estimated_watched_seconds: null

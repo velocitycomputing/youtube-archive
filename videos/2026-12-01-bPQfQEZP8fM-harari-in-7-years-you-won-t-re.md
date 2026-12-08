@@ -5,13 +5,13 @@ title: Harari In 7 Years, You Won’t Recognize the Reality Around You
 channel: The Next Human
 url: "https://www.youtube.com/watch?v=bPQfQEZP8fM"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:58:34Z"
+watched_at: "2026-12-01T23:58:20Z"
 watch_count: 1
 duration_seconds: 2452
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 86
+history_label: Dec 1
+history_order: 100
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

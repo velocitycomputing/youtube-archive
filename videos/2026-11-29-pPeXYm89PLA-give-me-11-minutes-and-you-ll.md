@@ -5,13 +5,13 @@ title: "Give Me 11 Minutes and You'll Never Feel Lost On The Fretboard Again"
 channel: Daniel Seriff
 url: "https://www.youtube.com/watch?v=pPeXYm89PLA"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:58:01Z"
+watched_at: "2026-11-29T23:57:47Z"
 watch_count: 1
 duration_seconds: 706
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 29
-history_order: 119
+history_order: 133
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
