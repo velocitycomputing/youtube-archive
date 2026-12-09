@@ -5,13 +5,13 @@ title: Unfortunately, Getting Good at Guitar Really Is These Fundamentals
 channel: Dr. Andre Fludd
 url: "https://www.youtube.com/watch?v=tsw-ho4sj4U"
 watched_date: "2026-12-05"
-watched_at: "2026-12-05T23:59:08Z"
+watched_at: "2026-12-05T23:58:49Z"
 watch_count: 1
 duration_seconds: 1734
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 52
+history_order: 71
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

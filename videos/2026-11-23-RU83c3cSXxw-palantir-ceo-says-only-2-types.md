@@ -5,13 +5,13 @@ title: Palantir CEO Says Only 2 Types of Jobs Are SAFE From AI
 channel: Finance Bureau
 url: "https://www.youtube.com/watch?v=RU83c3cSXxw"
 watched_date: "2026-11-23"
-watched_at: "2026-11-23T23:56:47Z"
+watched_at: "2026-11-23T23:56:41Z"
 watch_count: 1
 duration_seconds: 932
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 23
-history_order: 193
+history_order: 199
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 932

@@ -5,13 +5,13 @@ title: This Chest Workout Won Me 6 Olympias
 channel: Chris Bumstead
 url: "https://www.youtube.com/watch?v=ynbS3UZT2O8"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:58:55Z"
+watched_at: "2026-12-03T23:58:36Z"
 watch_count: 1
 duration_seconds: 1108
 source: youtube-history-browser
 added_date: ""
 history_label: Thursday
-history_order: 65
+history_order: 84
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 111

@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:IYfvRqoZUq0"
-video_id: IYfvRqoZUq0
-title: People Have No Idea What’s About To Happen…
-channel: Tom Scryleus
-url: "https://www.youtube.com/watch?v=IYfvRqoZUq0"
-watched_date: "2026-09-15"
-watched_at: "2026-09-15T12:00:00Z"
+record_id: "youtube:dr98S0fDNy8"
+video_id: dr98S0fDNy8
+title: "The 10 Best Pedals You'll Ever Play (The \"Lifetime\" List)"
+channel: One Tone
+url: "https://www.youtube.com/watch?v=dr98S0fDNy8"
+watched_date: "2026-12-08"
+watched_at: "2026-12-08T23:59:46Z"
 watch_count: 1
-duration_seconds: 1719
+duration_seconds: 1289
 source: youtube-history-browser
 added_date: ""
-history_label: Sep 15
-history_order: 319
+history_label: Yesterday
+history_order: 14
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 100
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: borderline
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary
