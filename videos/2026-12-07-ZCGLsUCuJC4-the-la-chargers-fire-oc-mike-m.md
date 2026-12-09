@@ -5,13 +5,13 @@ title: The LA Chargers FIRE OC Mike McDaniel - Instant Reaction!
 channel: Check The Mic with Steve Palazzolo & Sam Monson
 url: "https://www.youtube.com/watch?v=ZCGLsUCuJC4"
 watched_date: "2026-12-07"
-watched_at: "2026-12-07T23:59:49Z"
+watched_at: "2026-12-07T23:59:30Z"
 watch_count: 1
 duration_seconds: 1585
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 11
+history_label: Monday
+history_order: 30
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

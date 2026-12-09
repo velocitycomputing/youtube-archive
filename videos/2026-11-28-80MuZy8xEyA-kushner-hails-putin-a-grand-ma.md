@@ -5,13 +5,13 @@ title: "Kushner hails Putin a \"grand master of politics\" (VLAD REACTS)"
 channel: Vlad Vexler Chat
 url: "https://www.youtube.com/watch?v=80MuZy8xEyA"
 watched_date: "2026-11-28"
-watched_at: "2026-11-28T23:57:34Z"
+watched_at: "2026-11-28T23:57:16Z"
 watch_count: 1
 duration_seconds: 1481
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 28
-history_order: 146
+history_order: 164
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 1481

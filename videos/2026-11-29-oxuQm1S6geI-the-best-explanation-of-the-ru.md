@@ -5,13 +5,13 @@ title: The Best Explanation of the Russian Mindset You’ll Ever Hear - Sir Anto
 channel: TRIGGERnometry Clips
 url: "https://www.youtube.com/watch?v=oxuQm1S6geI"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:57:52Z"
+watched_at: "2026-11-29T23:57:34Z"
 watch_count: 1
 duration_seconds: 1232
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 29
-history_order: 128
+history_order: 146
 watched_at_precision: date-from-history-label
 watched_percent: 53
 estimated_watched_seconds: 653

@@ -5,13 +5,13 @@ title: "it's over."
 channel: samuraiguitarist
 url: "https://www.youtube.com/watch?v=bD2BeX7jooY"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:57:57Z"
+watched_at: "2026-11-29T23:57:39Z"
 watch_count: 1
 duration_seconds: 738
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 29
-history_order: 123
+history_order: 141
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

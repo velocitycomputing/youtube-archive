@@ -5,13 +5,13 @@ title: How a 40-Day Water-Only Fast Changed My Life - Chris Huntsman
 channel: Jimmy Rex
 url: "https://www.youtube.com/watch?v=lQap6qZYA_c"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:59Z"
+watched_at: "2026-12-08T23:59:40Z"
 watch_count: 1
 duration_seconds: 2895
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 1
+history_label: Yesterday
+history_order: 20
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 2895

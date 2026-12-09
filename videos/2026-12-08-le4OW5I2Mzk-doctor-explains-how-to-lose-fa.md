@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:q_3Up2cPk5E"
-video_id: q_3Up2cPk5E
-title: "The terrifying saga of AI agent swarm escaping OpenAI | Daniel Kokotajlo and Lex Fridman"
-channel: Lex Clips
-url: "https://www.youtube.com/watch?v=q_3Up2cPk5E"
-watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:58:24Z"
+record_id: "youtube:le4OW5I2Mzk"
+video_id: le4OW5I2Mzk
+title: "Doctor Explains: How to Lose Fat As Fast as Humanly Possible"
+channel: Sean OMara, MD JD, Health & Performance Optimizing
+url: "https://www.youtube.com/watch?v=le4OW5I2Mzk"
+watched_date: "2026-12-08"
+watched_at: "2026-12-08T23:59:45Z"
 watch_count: 1
-duration_seconds: 1749
+duration_seconds: 1003
 source: youtube-history-browser
 added_date: ""
-history_label: Dec 1
-history_order: 96
+history_label: Yesterday
+history_order: 15
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

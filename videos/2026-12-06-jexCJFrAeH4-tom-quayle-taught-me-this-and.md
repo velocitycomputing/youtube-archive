@@ -5,13 +5,13 @@ title: "Tom Quayle Taught Me THIS and it 10X'd My Playing"
 channel: Daniel Seriff
 url: "https://www.youtube.com/watch?v=jexCJFrAeH4"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:30Z"
+watched_at: "2026-12-06T23:59:11Z"
 watch_count: 1
 duration_seconds: 963
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 30
+history_order: 49
 watched_at_precision: date-from-history-label
 watched_percent: 53
 estimated_watched_seconds: null

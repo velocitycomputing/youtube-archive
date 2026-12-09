@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:6wc3OuLUiOk"
-video_id: 6wc3OuLUiOk
-title: The future with AI will be very different from what we’re being sold - Stephen Wolfram
-channel: Jon Hernández
-url: "https://www.youtube.com/watch?v=6wc3OuLUiOk"
-watched_date: "2026-11-24"
-watched_at: "2026-11-24T23:57:01Z"
+record_id: "youtube:IYfvRqoZUq0"
+video_id: IYfvRqoZUq0
+title: People Have No Idea What’s About To Happen…
+channel: Tom Scryleus
+url: "https://www.youtube.com/watch?v=IYfvRqoZUq0"
+watched_date: "2026-12-08"
+watched_at: "2026-12-08T23:59:51Z"
 watch_count: 1
-duration_seconds: 6140
+duration_seconds: 1719
 source: youtube-history-browser
 added_date: ""
-history_label: Nov 24
-history_order: 179
+history_label: Yesterday
+history_order: 9
 watched_at_precision: date-from-history-label
-watched_percent: 100
+watched_percent: 48
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -32,7 +32,7 @@ ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
-topic_domain: other
+topic_domain: borderline
 status: new
 routed_to: null
 ---

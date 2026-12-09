@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:69lmLakvDdE"
-video_id: 69lmLakvDdE
-title: "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506"
-channel: Lex Fridman
-url: "https://www.youtube.com/watch?v=69lmLakvDdE"
-watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:20Z"
+record_id: "youtube:7wFubluDWgA"
+video_id: 7wFubluDWgA
+title: We are reaching the human limit in sports...and athletes are breaking
+channel: Michael MacKelvie
+url: "https://www.youtube.com/watch?v=7wFubluDWgA"
+watched_date: "2026-12-08"
+watched_at: "2026-12-08T23:59:58Z"
 watch_count: 1
-duration_seconds: 13202
+duration_seconds: 1970
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 40
+history_label: Yesterday
+history_order: 2
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 50
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

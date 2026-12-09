@@ -5,13 +5,13 @@ title: The Iconic Led Zeppelin Tone Everyone Gets Wrong
 channel: Ayla Tesler-Mabé
 url: "https://www.youtube.com/watch?v=Xxg5AbzKfeM"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:58:35Z"
+watched_at: "2026-12-02T23:58:16Z"
 watch_count: 1
 duration_seconds: 800
 source: youtube-history-browser
 added_date: ""
-history_label: Wednesday
-history_order: 85
+history_label: Dec 2
+history_order: 104
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
