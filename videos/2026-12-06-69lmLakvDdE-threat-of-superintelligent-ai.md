@@ -5,13 +5,13 @@ title: "Threat of Superintelligent AI and the Future of Human Civilization | Lex
 channel: Lex Fridman
 url: "https://www.youtube.com/watch?v=69lmLakvDdE"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:59:01Z"
+watched_at: "2026-12-06T23:58:40Z"
 watch_count: 1
 duration_seconds: 13202
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 59
+history_order: 80
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

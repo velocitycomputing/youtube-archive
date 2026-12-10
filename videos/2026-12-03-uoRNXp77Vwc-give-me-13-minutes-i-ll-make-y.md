@@ -5,13 +5,13 @@ title: "Give Me 13 Minutes, I'll Make You Disgustingly Good at Motion Design"
 channel: Chase AI
 url: "https://www.youtube.com/watch?v=uoRNXp77Vwc"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:58:34Z"
+watched_at: "2026-12-03T23:58:13Z"
 watch_count: 1
 duration_seconds: 777
 source: youtube-history-browser
 added_date: ""
-history_label: Thursday
-history_order: 86
+history_label: Dec 3
+history_order: 107
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

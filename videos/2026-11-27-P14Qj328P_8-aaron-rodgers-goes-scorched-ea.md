@@ -5,13 +5,13 @@ title: Aaron Rodgers goes SCORCHED EARTH on Mike McCarthy - Instant reaction!!
 channel: Check The Mic with Steve Palazzolo & Sam Monson
 url: "https://www.youtube.com/watch?v=P14Qj328P_8"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:57:03Z"
+watched_at: "2026-11-27T23:56:42Z"
 watch_count: 1
 duration_seconds: 2081
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 177
+history_order: 198
 watched_at_precision: date-from-history-label
 watched_percent: 11
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: Midnight Blues Ballad Guitar Backing Track Jam in E Minor
 channel: Elevated Jam Tracks
 url: "https://www.youtube.com/watch?v=yKs8G0CEcZc"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:36Z"
+watched_at: "2026-12-08T23:59:15Z"
 watch_count: 1
 duration_seconds: 744
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 24
+history_label: Tuesday
+history_order: 45
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

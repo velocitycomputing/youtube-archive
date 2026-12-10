@@ -5,13 +5,13 @@ title: "Inside America's New #1 Restaurant | Full Service"
 channel: Insider Food
 url: "https://www.youtube.com/watch?v=J-lEHpqcOO8"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:58:15Z"
+watched_at: "2026-12-02T23:57:54Z"
 watch_count: 1
 duration_seconds: 885
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 2
-history_order: 105
+history_order: 126
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

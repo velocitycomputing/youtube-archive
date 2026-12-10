@@ -5,13 +5,13 @@ title: 1968 Vietnam LRP Beef with Rice Review Food Packet Long Range Patrol Reco
 channel: Steve1989MREInfo
 url: "https://www.youtube.com/watch?v=QaoScp6Chk4"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:58:14Z"
+watched_at: "2026-12-02T23:57:53Z"
 watch_count: 1
 duration_seconds: 1980
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 2
-history_order: 106
+history_order: 127
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

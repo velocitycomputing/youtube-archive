@@ -5,13 +5,13 @@ title: Trump, Azerbaijan, and the South Caucasus Balancing Act
 channel: Geopolitical Futures
 url: "https://www.youtube.com/watch?v=MKVatW9y-NA"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:39Z"
+watched_at: "2026-12-08T23:59:18Z"
 watch_count: 1
 duration_seconds: 2119
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 21
+history_label: Tuesday
+history_order: 42
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 212
