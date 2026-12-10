@@ -5,13 +5,13 @@ title: We are reaching the human limit in sports...and athletes are breaking
 channel: Michael MacKelvie
 url: "https://www.youtube.com/watch?v=7wFubluDWgA"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:58Z"
+watched_at: "2026-12-08T23:59:37Z"
 watch_count: 1
 duration_seconds: 1970
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 2
+history_label: Tuesday
+history_order: 23
 watched_at_precision: date-from-history-label
 watched_percent: 50
 estimated_watched_seconds: 985

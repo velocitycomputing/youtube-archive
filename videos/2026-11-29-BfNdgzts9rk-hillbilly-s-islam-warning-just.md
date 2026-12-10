@@ -5,13 +5,13 @@ title: Hillbilly’s Islam Warning Just Went Viral…
 channel: Tal Oran - TheTravelingClatt
 url: "https://www.youtube.com/watch?v=BfNdgzts9rk"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:57:44Z"
+watched_at: "2026-11-29T23:57:23Z"
 watch_count: 1
 duration_seconds: 903
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 29
-history_order: 136
+history_order: 157
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

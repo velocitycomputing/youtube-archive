@@ -5,13 +5,13 @@ title: This 15 Minute Amp Setup Will Drastically Improve Your Tone
 channel: Micheal Travis
 url: "https://www.youtube.com/watch?v=JPAwWpxPySE"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:57:14Z"
+watched_at: "2026-11-27T23:56:53Z"
 watch_count: 1
 duration_seconds: 1006
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 166
+history_order: 187
 watched_at_precision: date-from-history-label
 watched_percent: 46
 estimated_watched_seconds: null

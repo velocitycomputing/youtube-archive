@@ -5,13 +5,13 @@ title: "Doctor Explains: How to Lose Fat As Fast as Humanly Possible"
 channel: Sean OMara, MD JD, Health & Performance Optimizing
 url: "https://www.youtube.com/watch?v=le4OW5I2Mzk"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:45Z"
+watched_at: "2026-12-08T23:59:24Z"
 watch_count: 1
 duration_seconds: 1003
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 15
+history_label: Tuesday
+history_order: 36
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 100

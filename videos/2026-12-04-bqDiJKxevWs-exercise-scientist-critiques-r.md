@@ -5,13 +5,13 @@ title: Exercise Scientist Critiques Ronnie Coleman
 channel: Renaissance Periodization
 url: "https://www.youtube.com/watch?v=bqDiJKxevWs"
 watched_date: "2026-12-04"
-watched_at: "2026-12-04T23:58:48Z"
+watched_at: "2026-12-04T23:58:27Z"
 watch_count: 1
 duration_seconds: 1209
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 72
+history_order: 93
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 121
