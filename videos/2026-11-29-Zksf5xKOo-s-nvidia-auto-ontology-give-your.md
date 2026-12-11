@@ -5,13 +5,13 @@ title: "NVIDIA Auto Ontology: Give Your AI a Map of Your Database (Free)"
 channel: Syed Humair
 url: "https://www.youtube.com/watch?v=Zksf5xKOo-s"
 watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:57:25Z"
+watched_at: "2026-11-29T23:57:16Z"
 watch_count: 1
 duration_seconds: 1540
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 29
-history_order: 155
+history_order: 164
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

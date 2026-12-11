@@ -5,13 +5,13 @@ title: Anthropic just triggered an EMERGENCY panel...
 channel: Wes Roth
 url: "https://www.youtube.com/watch?v=hW-DwhEY8FA"
 watched_date: "2026-11-30"
-watched_at: "2026-11-30T23:57:30Z"
+watched_at: "2026-11-30T23:57:21Z"
 watch_count: 1
 duration_seconds: 1319
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 30
-history_order: 150
+history_order: 159
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: "Grimes | The Magnificent Others with Billy Corgan"
 channel: The Magnificent Others with Billy Corgan
 url: "https://www.youtube.com/watch?v=eQC6g_hujh0"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:11Z"
+watched_at: "2026-12-08T23:59:02Z"
 watch_count: 1
 duration_seconds: 6427
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 49
+history_order: 58
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

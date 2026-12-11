@@ -5,13 +5,13 @@ title: The SIMPLE Way To BURN The Fat Around Your Organs
 channel: The Diary Of A CEO Clips
 url: "https://www.youtube.com/watch?v=3W19QMhqd98"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:59:42Z"
+watched_at: "2026-12-09T23:59:32Z"
 watch_count: 1
 duration_seconds: 784
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 18
+history_label: Wednesday
+history_order: 28
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 78

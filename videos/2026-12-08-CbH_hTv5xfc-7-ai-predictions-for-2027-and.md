@@ -5,13 +5,13 @@ title: 7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)
 channel: "AI News & Strategy Daily | Nate B Jones"
 url: "https://www.youtube.com/watch?v=CbH_hTv5xfc"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:59:21Z"
+watched_at: "2026-12-08T23:59:11Z"
 watch_count: 1
 duration_seconds: 1136
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 39
+history_order: 49
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
