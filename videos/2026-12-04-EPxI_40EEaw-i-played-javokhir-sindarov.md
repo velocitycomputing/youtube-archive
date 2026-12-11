@@ -5,13 +5,13 @@ title: I Played Javokhir Sindarov
 channel: Anna Cramling
 url: "https://www.youtube.com/watch?v=EPxI_40EEaw"
 watched_date: "2026-12-04"
-watched_at: "2026-12-04T23:58:24Z"
+watched_at: "2026-12-04T23:58:15Z"
 watch_count: 1
 duration_seconds: 1081
 source: youtube-history-browser
 added_date: ""
-history_label: Friday
-history_order: 96
+history_label: Dec 4
+history_order: 105
 watched_at_precision: date-from-history-label
 watched_percent: 43
 estimated_watched_seconds: null

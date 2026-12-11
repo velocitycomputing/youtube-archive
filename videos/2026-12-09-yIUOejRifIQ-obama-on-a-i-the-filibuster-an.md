@@ -5,13 +5,13 @@ title: "Obama on A.I., the Filibuster and the Feeling That No One’s in Control
 channel: The Ezra Klein Show
 url: "https://www.youtube.com/watch?v=yIUOejRifIQ"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:59:47Z"
+watched_at: "2026-12-09T23:59:37Z"
 watch_count: 1
 duration_seconds: 5959
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 13
+history_label: Wednesday
+history_order: 23
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 596

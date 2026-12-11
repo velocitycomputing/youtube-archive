@@ -5,13 +5,13 @@ title: "An honest conversation about what's happening in AI"
 channel: Dwarkesh Patel
 url: "https://www.youtube.com/watch?v=TbKkN1cesTo"
 watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:56:51Z"
+watched_at: "2026-11-27T23:56:43Z"
 watch_count: 1
 duration_seconds: 5762
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 27
-history_order: 189
+history_order: 197
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: "Behringer Centaur vs $300 Boutique Pedals | The Results Shocked Me"
 channel: Ray Gehring Music
 url: "https://www.youtube.com/watch?v=f08fNz2XJEg"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:58:11Z"
+watched_at: "2026-12-03T23:58:02Z"
 watch_count: 1
 duration_seconds: 867
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 3
-history_order: 109
+history_order: 118
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

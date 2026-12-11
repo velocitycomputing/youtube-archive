@@ -5,13 +5,13 @@ title: How Japanese Craftsmen Build High-End Speakers Perfected Over 50 Years fo
 channel: ジャパニーズインダストリー / Japanese Industry
 url: "https://www.youtube.com/watch?v=Oz89TVPdLPM"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:57:45Z"
+watched_at: "2026-12-01T23:57:36Z"
 watch_count: 1
 duration_seconds: 1189
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 1
-history_order: 135
+history_order: 144
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

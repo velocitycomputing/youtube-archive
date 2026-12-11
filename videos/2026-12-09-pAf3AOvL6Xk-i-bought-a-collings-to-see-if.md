@@ -5,13 +5,13 @@ title: I Bought A Collings To See If The Hype Is Real
 channel: Phillip McKnight
 url: "https://www.youtube.com/watch?v=pAf3AOvL6Xk"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:59:41Z"
+watched_at: "2026-12-09T23:59:31Z"
 watch_count: 1
 duration_seconds: 1138
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 19
+history_label: Wednesday
+history_order: 29
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

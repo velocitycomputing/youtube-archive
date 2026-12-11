@@ -5,13 +5,13 @@ title: "How Ozempic is Secretly Changing American Society | Joe Rogan"
 channel: Fan Reaction Channel
 url: "https://www.youtube.com/watch?v=03cZ1Oq2dBc"
 watched_date: "2026-12-07"
-watched_at: "2026-12-07T23:59:05Z"
+watched_at: "2026-12-07T23:58:56Z"
 watch_count: 1
 duration_seconds: 2673
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 55
+history_order: 64
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 2673

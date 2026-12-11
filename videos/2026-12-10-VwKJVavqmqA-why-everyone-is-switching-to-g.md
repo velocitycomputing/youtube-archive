@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:tN-US2Vm6mM"
-video_id: tN-US2Vm6mM
-title: I Promise This Will Be the Best Turkey of Your Life
-channel: ThatDudeCanCook
-url: "https://www.youtube.com/watch?v=tN-US2Vm6mM"
-watched_date: "2026-11-29"
-watched_at: "2026-11-29T23:57:17Z"
+record_id: "youtube:VwKJVavqmqA"
+video_id: VwKJVavqmqA
+title: Why Everyone Is Switching to Gemini 4 Neon (w/ Google DeepMind)
+channel: Riley Brown
+url: "https://www.youtube.com/watch?v=VwKJVavqmqA"
+watched_date: "2026-12-10"
+watched_at: "2026-12-10T23:59:49Z"
 watch_count: 1
-duration_seconds: 1205
+duration_seconds: 2570
 source: youtube-history-browser
 added_date: ""
-history_label: Nov 29
-history_order: 163
+history_label: Yesterday
+history_order: 11
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---
