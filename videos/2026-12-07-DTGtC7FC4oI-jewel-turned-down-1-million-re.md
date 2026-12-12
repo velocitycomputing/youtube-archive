@@ -5,13 +5,13 @@ title: Jewel Turned Down $1 Million Record Deal When She Was Homeless
 channel: PowerfulJRE
 url: "https://www.youtube.com/watch?v=DTGtC7FC4oI"
 watched_date: "2026-12-07"
-watched_at: "2026-12-07T23:58:49Z"
+watched_at: "2026-12-07T23:58:36Z"
 watch_count: 1
 duration_seconds: 870
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 71
+history_order: 84
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

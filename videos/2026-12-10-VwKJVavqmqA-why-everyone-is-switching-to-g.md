@@ -1,17 +1,17 @@
 ---
 record_id: "youtube:VwKJVavqmqA"
 video_id: VwKJVavqmqA
-title: Why Everyone Is Switching to Gemini 4 Neon (w/ Google DeepMind)
+title: "Why Everyone Is Switching to Gemini 4 Neon | Google's Logan Kilpatrick"
 channel: Riley Brown
 url: "https://www.youtube.com/watch?v=VwKJVavqmqA"
 watched_date: "2026-12-10"
-watched_at: "2026-12-10T23:59:49Z"
+watched_at: "2026-12-10T23:59:37Z"
 watch_count: 1
 duration_seconds: 2570
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 11
+history_label: Thursday
+history_order: 23
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

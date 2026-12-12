@@ -5,13 +5,13 @@ title: "Ben Hodges: Russia Can't Beat Ukraine. Its War on Europe Has Already Sta
 channel: One Decision
 url: "https://www.youtube.com/watch?v=h38VjX285Fg"
 watched_date: "2026-12-10"
-watched_at: "2026-12-10T23:59:56Z"
+watched_at: "2026-12-10T23:59:43Z"
 watch_count: 1
 duration_seconds: 3385
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 4
+history_label: Thursday
+history_order: 17
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 338

@@ -5,13 +5,13 @@ title: Once you hear music as numbers, playing guitar becomes embarrassingly sim
 channel: Wejam Improvisation
 url: "https://www.youtube.com/watch?v=TLo5K1EdFmA"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:59:44Z"
+watched_at: "2026-12-09T23:59:31Z"
 watch_count: 1
 duration_seconds: 1093
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 16
+history_order: 29
 watched_at_precision: date-from-history-label
 watched_percent: 13
 estimated_watched_seconds: null
