@@ -5,13 +5,13 @@ title: "\"Should Normal People Be Scared of AI?\" Emad Mostaque Warns: ‘’YES
 channel: The Beyond Tomorrow Podcast with Julian Issa
 url: "https://www.youtube.com/watch?v=AQj6sNDlLF8"
 watched_date: "2026-12-11"
-watched_at: "2026-12-11T23:59:47Z"
+watched_at: "2026-12-11T23:59:28Z"
 watch_count: 1
 duration_seconds: 7920
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 13
+history_label: Friday
+history_order: 32
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: "Why Everyone Is Switching to Gemini 4 Neon | Google's Logan Kilpatrick"
 channel: Riley Brown
 url: "https://www.youtube.com/watch?v=VwKJVavqmqA"
 watched_date: "2026-12-10"
-watched_at: "2026-12-10T23:59:37Z"
+watched_at: "2026-12-10T23:59:18Z"
 watch_count: 1
 duration_seconds: 2570
 source: youtube-history-browser
 added_date: ""
 history_label: Thursday
-history_order: 23
+history_order: 42
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

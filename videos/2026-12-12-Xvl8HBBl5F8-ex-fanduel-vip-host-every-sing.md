@@ -5,13 +5,13 @@ title: "Ex-FanDuel VIP host: \"Every single VIP is a problem gambler\""
 channel: CBS News
 url: "https://www.youtube.com/watch?v=Xvl8HBBl5F8"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:59Z"
+watched_at: "2026-12-12T23:59:40Z"
 watch_count: 1
 duration_seconds: 677
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 1
+history_label: Yesterday
+history_order: 20
 watched_at_precision: date-from-history-label
 watched_percent: 17
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: borderline
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: borderline
+status: new
+routed_to: null
 ---
 
 ## Summary

@@ -5,13 +5,13 @@ title: "Trump’s CIA chief breaks ranks as Ukraine’s long-range strikes pile 
 channel: The Trump Report with Maddie Hale
 url: "https://www.youtube.com/watch?v=ALkJpll2kjI"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:58:59Z"
+watched_at: "2026-12-08T23:58:40Z"
 watch_count: 1
 duration_seconds: 1858
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 61
+history_order: 80
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 1858
