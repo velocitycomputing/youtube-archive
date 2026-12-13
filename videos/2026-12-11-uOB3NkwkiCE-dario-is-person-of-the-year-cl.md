@@ -5,13 +5,13 @@ title: "Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Q
 channel: Peter H. Diamandis
 url: "https://www.youtube.com/watch?v=uOB3NkwkiCE"
 watched_date: "2026-12-11"
-watched_at: "2026-12-11T23:59:48Z"
+watched_at: "2026-12-11T23:59:29Z"
 watch_count: 1
 duration_seconds: 3076
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 12
+history_label: Friday
+history_order: 31
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

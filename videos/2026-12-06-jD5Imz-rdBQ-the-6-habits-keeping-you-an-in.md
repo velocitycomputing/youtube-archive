@@ -5,13 +5,13 @@ title: The 6 Habits Keeping You An Intermediate Guitarist
 channel: The Donut Doctor
 url: "https://www.youtube.com/watch?v=jD5Imz-rdBQ"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:58:11Z"
+watched_at: "2026-12-06T23:57:52Z"
 watch_count: 1
 duration_seconds: 960
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 109
+history_label: Dec 6
+history_order: 128
 watched_at_precision: date-from-history-label
 watched_percent: 50
 estimated_watched_seconds: null
