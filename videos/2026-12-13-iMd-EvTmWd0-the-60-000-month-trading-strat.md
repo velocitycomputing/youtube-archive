@@ -4,14 +4,14 @@ video_id: iMd-EvTmWd0
 title: The $60,000/Month Trading Strategy (Less Than 1 Hour a Day)
 channel: Nautilus
 url: "https://www.youtube.com/watch?v=iMd-EvTmWd0"
-watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:36Z"
+watched_date: "2026-12-13"
+watched_at: "2026-12-13T23:59:57Z"
 watch_count: 1
 duration_seconds: 1633
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 24
+history_order: 3
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 163

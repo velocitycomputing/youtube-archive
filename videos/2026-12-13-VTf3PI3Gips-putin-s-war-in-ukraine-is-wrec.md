@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:52AaPn0CiG0"
-video_id: 52AaPn0CiG0
-title: "Soul Rhythm Chops: Hendrix-isms, Riffs & Blues Double Stops to Elevate Your Chords!"
-channel: Alex Farran Guitar
-url: "https://www.youtube.com/watch?v=52AaPn0CiG0"
+record_id: "youtube:VTf3PI3Gips"
+video_id: VTf3PI3Gips
+title: "Putin's war in Ukraine is wrecking Russia | The Economist"
+channel: The Economist
+url: "https://www.youtube.com/watch?v=VTf3PI3Gips"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:46Z"
+watched_at: "2026-12-13T23:59:50Z"
 watch_count: 1
-duration_seconds: 1418
+duration_seconds: 602
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 14
+history_label: Yesterday
+history_order: 10
 watched_at_precision: date-from-history-label
-watched_percent: 75
+watched_percent: 100
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8

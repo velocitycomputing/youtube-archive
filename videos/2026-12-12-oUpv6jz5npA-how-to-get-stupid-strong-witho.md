@@ -5,13 +5,13 @@ title: How To Get Stupid Strong Without Lifting Heavy w/ Zach Even-Esh
 channel: Garage Strength
 url: "https://www.youtube.com/watch?v=oUpv6jz5npA"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:43Z"
+watched_at: "2026-12-12T23:59:31Z"
 watch_count: 1
 duration_seconds: 4965
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 17
+history_label: Saturday
+history_order: 29
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

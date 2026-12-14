@@ -5,13 +5,13 @@ title: What Went Wrong Los Angeles Chargers?
 channel: Check The Mic with Steve Palazzolo & Sam Monson
 url: "https://www.youtube.com/watch?v=iGsKNcam6TM"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:58:45Z"
+watched_at: "2026-12-08T23:58:35Z"
 watch_count: 1
 duration_seconds: 1402
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 75
+history_order: 85
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: Why You Need to Read Hard Books
 channel: Dr. Ryan Topping
 url: "https://www.youtube.com/watch?v=Snw6H4eVjro"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:45Z"
+watched_at: "2026-12-12T23:59:33Z"
 watch_count: 1
 duration_seconds: 1106
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 15
+history_label: Saturday
+history_order: 27
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
