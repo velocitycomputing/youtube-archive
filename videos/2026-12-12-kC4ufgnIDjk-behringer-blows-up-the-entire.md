@@ -5,13 +5,13 @@ title: Behringer BLOWS UP The Entire Guitar Market With Latest Announcement!
 channel: One Tone
 url: "https://www.youtube.com/watch?v=kC4ufgnIDjk"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:42Z"
+watched_at: "2026-12-12T23:59:30Z"
 watch_count: 1
 duration_seconds: 1356
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 18
+history_label: Saturday
+history_order: 30
 watched_at_precision: date-from-history-label
 watched_percent: 25
 estimated_watched_seconds: null

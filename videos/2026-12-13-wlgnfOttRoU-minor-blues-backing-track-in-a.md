@@ -5,13 +5,13 @@ title: "Minor Blues Backing Track in A minor | 12 Bar Blues"
 channel: Jam Along Backing Tracks
 url: "https://www.youtube.com/watch?v=wlgnfOttRoU"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:48Z"
+watched_at: "2026-12-13T23:59:36Z"
 watch_count: 1
 duration_seconds: 812
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 12
+history_label: Yesterday
+history_order: 24
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
