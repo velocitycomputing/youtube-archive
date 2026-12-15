@@ -5,13 +5,13 @@ title: "I think I'm addicted to Neon"
 channel: Theo - t3․gg
 url: "https://www.youtube.com/watch?v=fpjDwg-1ATA"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:58:52Z"
+watched_at: "2026-12-09T23:58:47Z"
 watch_count: 1
 duration_seconds: 811
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 68
+history_order: 73
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

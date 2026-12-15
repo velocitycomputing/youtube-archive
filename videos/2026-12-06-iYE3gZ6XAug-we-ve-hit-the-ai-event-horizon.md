@@ -5,13 +5,13 @@ title: "We've Hit the AI Event Horizon"
 channel: Tom Bilyeu Clips
 url: "https://www.youtube.com/watch?v=iYE3gZ6XAug"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:57:51Z"
+watched_at: "2026-12-06T23:57:46Z"
 watch_count: 1
 duration_seconds: 1392
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 6
-history_order: 129
+history_order: 134
 watched_at_precision: date-from-history-label
 watched_percent: 36
 estimated_watched_seconds: null

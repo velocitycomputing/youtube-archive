@@ -5,13 +5,13 @@ title: "TheGigRig QuarterMaster: A Pedalboard Game Changer?"
 channel: Vinny The Axe
 url: "https://www.youtube.com/watch?v=P3rt_V3TspI"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:49Z"
+watched_at: "2026-12-13T23:59:44Z"
 watch_count: 1
 duration_seconds: 736
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 11
+history_label: Sunday
+history_order: 16
 watched_at_precision: date-from-history-label
 watched_percent: 39
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

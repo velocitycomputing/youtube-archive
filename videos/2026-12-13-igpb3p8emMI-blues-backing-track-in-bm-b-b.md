@@ -5,13 +5,13 @@ title: "Blues Backing Track in Bm | B.B King | 90 BPM"
 channel: Evergreen Jam Track
 url: "https://www.youtube.com/watch?v=igpb3p8emMI"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:37Z"
+watched_at: "2026-12-13T23:59:32Z"
 watch_count: 1
 duration_seconds: 772
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 23
+history_label: Sunday
+history_order: 28
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

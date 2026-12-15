@@ -5,13 +5,13 @@ title: "Wharton’s Top AI Professor: Stop Starting Software Companies — The R
 channel: Silicon Valley Girl
 url: "https://www.youtube.com/watch?v=sHHYVvG_C4Q"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:32Z"
+watched_at: "2026-12-12T23:59:27Z"
 watch_count: 1
 duration_seconds: 3221
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 28
+history_order: 33
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: borderline
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: borderline
+status: new
+routed_to: null
 ---
 
 ## Summary

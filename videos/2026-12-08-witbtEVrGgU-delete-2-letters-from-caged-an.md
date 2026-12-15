@@ -5,13 +5,13 @@ title: Delete 2 Letters from CAGED and Everything Will Finally Click
 channel: Jake Burns Guitar
 url: "https://www.youtube.com/watch?v=witbtEVrGgU"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:58:23Z"
+watched_at: "2026-12-08T23:58:18Z"
 watch_count: 1
 duration_seconds: 1106
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 97
+history_label: Dec 8
+history_order: 102
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

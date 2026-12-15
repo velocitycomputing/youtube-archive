@@ -5,13 +5,13 @@ title: The Nashville Blueprint to Country Guitar
 channel: Premier Guitar
 url: "https://www.youtube.com/watch?v=DlmNDYjarSY"
 watched_date: "2026-11-30"
-watched_at: "2026-11-30T23:56:48Z"
+watched_at: "2026-11-30T23:56:47Z"
 watch_count: 1
 duration_seconds: 650
 source: youtube-history-browser
 added_date: ""
 history_label: Nov 30
-history_order: 192
+history_order: 193
 watched_at_precision: date-from-history-label
 watched_percent: 79
 estimated_watched_seconds: null

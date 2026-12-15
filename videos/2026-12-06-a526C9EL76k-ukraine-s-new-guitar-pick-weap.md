@@ -5,13 +5,13 @@ title: "Ukraine's New \"Guitar Pick\" Weapon Is a Nightmare for Russia"
 channel: The Military Show
 url: "https://www.youtube.com/watch?v=a526C9EL76k"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:57:53Z"
+watched_at: "2026-12-06T23:57:48Z"
 watch_count: 1
 duration_seconds: 1315
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 6
-history_order: 127
+history_order: 132
 watched_at_precision: date-from-history-label
 watched_percent: 24
 estimated_watched_seconds: 316

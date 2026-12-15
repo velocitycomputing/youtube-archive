@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:VwKJVavqmqA"
-video_id: VwKJVavqmqA
-title: "Why Gemini Neon is Taking Over | Google's Logan Kilpatrick"
-channel: Riley Brown
-url: "https://www.youtube.com/watch?v=VwKJVavqmqA"
-watched_date: "2026-12-10"
-watched_at: "2026-12-10T23:59:08Z"
+record_id: "youtube:wUBnvzh4g-M"
+video_id: wUBnvzh4g-M
+title: "BODYCAM: Officer Forced to Resign After Tasing & Arrest of 70 Year Old Woman"
+channel: "Oklahoma's Own"
+url: "https://www.youtube.com/watch?v=wUBnvzh4g-M"
+watched_date: "2026-12-14"
+watched_at: "2026-12-14T23:59:54Z"
 watch_count: 1
-duration_seconds: 2570
+duration_seconds: 1193
 source: youtube-history-browser
 added_date: ""
-history_label: Thursday
-history_order: 52
+history_label: Yesterday
+history_order: 6
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 84
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

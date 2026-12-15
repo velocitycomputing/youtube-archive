@@ -5,13 +5,13 @@ title: Why Some Guitarists Get Good Freakishly Fast
 channel: Blake Hawley
 url: "https://www.youtube.com/watch?v=R2WRVESD2eA"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:59:27Z"
+watched_at: "2026-12-12T23:59:22Z"
 watch_count: 1
 duration_seconds: 1168
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 33
+history_order: 38
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: "Daily Life of a Single Woman in a Chinese Megacity | City Life Vlog"
 channel: Mia chen
 url: "https://www.youtube.com/watch?v=RiSCQ51_vm8"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:58:43Z"
+watched_at: "2026-12-08T23:58:38Z"
 watch_count: 1
 duration_seconds: 696
 source: youtube-history-browser
 added_date: ""
-history_label: Tuesday
-history_order: 77
+history_label: Dec 8
+history_order: 82
 watched_at_precision: date-from-history-label
 watched_percent: 12
 estimated_watched_seconds: null
