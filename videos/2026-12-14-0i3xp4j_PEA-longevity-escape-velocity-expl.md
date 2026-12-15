@@ -4,16 +4,16 @@ video_id: 0i3xp4j_PEA
 title: "Longevity Escape Velocity Explained | Ray Kurzweil, Peter Diamandis & Dr. Jeffrey Gladden"
 channel: Genius Network Highlights
 url: "https://www.youtube.com/watch?v=0i3xp4j_PEA"
-watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:55Z"
+watched_date: "2026-12-14"
+watched_at: "2026-12-14T23:59:56Z"
 watch_count: 1
 duration_seconds: 4006
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 5
+history_order: 4
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 48
 estimated_watched_seconds: 401
 transcript_status: fetched
 transcript_content_hash: 46def00488e434a99ca88655e0dd80d100fee3481e7bdc5628b1a9d4e35125a4

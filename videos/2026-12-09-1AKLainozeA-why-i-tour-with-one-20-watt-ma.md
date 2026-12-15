@@ -5,13 +5,13 @@ title: Why I Tour With One 20-Watt Marshall
 channel: Greg Koch
 url: "https://www.youtube.com/watch?v=1AKLainozeA"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:58:58Z"
+watched_at: "2026-12-09T23:58:53Z"
 watch_count: 1
 duration_seconds: 1182
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 62
+history_order: 67
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

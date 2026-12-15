@@ -5,13 +5,13 @@ title: "FIRST TIME HEARING Jean-Luc Ponty- \"Renaissance\" & \"Mirage\" (Reactio
 channel: Retro Reactions
 url: "https://www.youtube.com/watch?v=G-ft3LthoE0"
 watched_date: "2026-12-03"
-watched_at: "2026-12-03T23:57:25Z"
+watched_at: "2026-12-03T23:57:19Z"
 watch_count: 1
 duration_seconds: 1112
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 3
-history_order: 155
+history_order: 161
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

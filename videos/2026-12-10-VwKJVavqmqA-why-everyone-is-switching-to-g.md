@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:AgWxAoIdD8g"
-video_id: AgWxAoIdD8g
-title: Anthropic Just Revealed How AI Is Really Taking Jobs
-channel: Arseny Shatokhin
-url: "https://www.youtube.com/watch?v=AgWxAoIdD8g"
-watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:57:07Z"
+record_id: "youtube:VwKJVavqmqA"
+video_id: VwKJVavqmqA
+title: "Why Everyone Is Switching to Gemini Neon | Google's Logan Kilpatrick"
+channel: Riley Brown
+url: "https://www.youtube.com/watch?v=VwKJVavqmqA"
+watched_date: "2026-12-10"
+watched_at: "2026-12-10T23:59:03Z"
 watch_count: 1
-duration_seconds: 726
+duration_seconds: 2570
 source: youtube-history-browser
 added_date: ""
-history_label: Dec 2
-history_order: 173
+history_label: Thursday
+history_order: 57
 watched_at_precision: date-from-history-label
-watched_percent: 16
+watched_percent: 10
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8

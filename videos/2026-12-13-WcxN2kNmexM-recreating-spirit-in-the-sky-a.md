@@ -5,13 +5,13 @@ title: "Recreating \"Spirit in the Sky\" - An In-Depth Look"
 channel: Josh Turner Guitar
 url: "https://www.youtube.com/watch?v=WcxN2kNmexM"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:40Z"
+watched_at: "2026-12-13T23:59:35Z"
 watch_count: 1
 duration_seconds: 1490
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 20
+history_label: Sunday
+history_order: 25
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary
