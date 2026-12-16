@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:X8_CUg8pMuI"
-video_id: X8_CUg8pMuI
-title: "Google DeepMind’s Vice President Warns: We’re Not Prepared for What’s Coming"
-channel: Jon Hernández
-url: "https://www.youtube.com/watch?v=X8_CUg8pMuI"
-watched_date: "2026-12-04"
-watched_at: "2026-12-04T23:57:26Z"
+record_id: "youtube:mUm_WZsa7l4"
+video_id: mUm_WZsa7l4
+title: "Intermit.Tech #029 - Testing 24v power distribution for 5v LEDs"
+channel: Intermit.Tech
+url: "https://www.youtube.com/watch?v=mUm_WZsa7l4"
+watched_date: "2026-12-15"
+watched_at: "2026-12-15T23:59:50Z"
 watch_count: 1
-duration_seconds: 3117
+duration_seconds: 9664
 source: youtube-history-browser
 added_date: ""
-history_label: Dec 4
-history_order: 154
+history_label: Yesterday
+history_order: 10
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

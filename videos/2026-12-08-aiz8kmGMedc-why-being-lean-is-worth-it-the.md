@@ -5,13 +5,13 @@ title: "Why Being Lean Is Worth It | The Lean Roadmap EP. 1"
 channel: Mayan Calisthenics
 url: "https://www.youtube.com/watch?v=aiz8kmGMedc"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:58:26Z"
+watched_at: "2026-12-08T23:58:12Z"
 watch_count: 1
 duration_seconds: 1172
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 8
-history_order: 94
+history_order: 108
 watched_at_precision: date-from-history-label
 watched_percent: 73
 estimated_watched_seconds: 856

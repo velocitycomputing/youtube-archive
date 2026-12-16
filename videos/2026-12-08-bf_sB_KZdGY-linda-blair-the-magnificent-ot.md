@@ -5,13 +5,13 @@ title: "Linda Blair | The Magnificent Others with Billy Corgan"
 channel: The Magnificent Others with Billy Corgan
 url: "https://www.youtube.com/watch?v=bf_sB_KZdGY"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:58:17Z"
+watched_at: "2026-12-08T23:58:03Z"
 watch_count: 1
 duration_seconds: 6613
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 8
-history_order: 103
+history_order: 117
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
