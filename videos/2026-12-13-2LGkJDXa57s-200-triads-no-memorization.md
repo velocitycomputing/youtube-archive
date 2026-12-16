@@ -5,13 +5,13 @@ title: 200+ Triads. No Memorization.
 channel: Marc i Strings
 url: "https://www.youtube.com/watch?v=2LGkJDXa57s"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:59:34Z"
+watched_at: "2026-12-13T23:59:19Z"
 watch_count: 1
 duration_seconds: 1017
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 26
+history_order: 41
 watched_at_precision: date-from-history-label
 watched_percent: 27
 estimated_watched_seconds: null

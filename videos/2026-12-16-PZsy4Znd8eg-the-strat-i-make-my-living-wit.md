@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:wUBnvzh4g-M"
-video_id: wUBnvzh4g-M
-title: "BODYCAM: Officer Forced to Resign After Tasing & Arrest of 70 Year Old Woman"
-channel: "Oklahoma's Own"
-url: "https://www.youtube.com/watch?v=wUBnvzh4g-M"
-watched_date: "2026-12-14"
-watched_at: "2026-12-14T23:59:54Z"
+record_id: "youtube:PZsy4Znd8eg"
+video_id: PZsy4Znd8eg
+title: The Strat I Make My Living With on Nashville’s Lower Broadway
+channel: Stephen Kelly Hunt
+url: "https://www.youtube.com/watch?v=PZsy4Znd8eg"
+watched_date: "2026-12-16"
+watched_at: "2026-12-16T23:59:53Z"
 watch_count: 1
-duration_seconds: 1193
+duration_seconds: 1320
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 6
+history_label: Today
+history_order: 7
 watched_at_precision: date-from-history-label
-watched_percent: 84
+watched_percent: 11
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: borderline
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary

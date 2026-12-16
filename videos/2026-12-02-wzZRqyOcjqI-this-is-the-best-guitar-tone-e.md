@@ -5,13 +5,13 @@ title: This Is The Best Guitar Tone Ever.
 channel: Ayla Tesler-Mabé
 url: "https://www.youtube.com/watch?v=wzZRqyOcjqI"
 watched_date: "2026-12-02"
-watched_at: "2026-12-02T23:57:06Z"
+watched_at: "2026-12-02T23:56:54Z"
 watch_count: 1
 duration_seconds: 832
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 2
-history_order: 174
+history_order: 186
 watched_at_precision: date-from-history-label
 watched_percent: 70
 estimated_watched_seconds: null
