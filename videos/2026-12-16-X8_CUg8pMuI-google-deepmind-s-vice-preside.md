@@ -5,13 +5,13 @@ title: "Google DeepMind’s Vice President Warns: We’re Not Prepared for What�
 channel: Jon Hernández
 url: "https://www.youtube.com/watch?v=X8_CUg8pMuI"
 watched_date: "2026-12-16"
-watched_at: "2026-12-16T23:59:58Z"
+watched_at: "2026-12-16T23:59:41Z"
 watch_count: 1
 duration_seconds: 3117
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 2
+history_label: Yesterday
+history_order: 19
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

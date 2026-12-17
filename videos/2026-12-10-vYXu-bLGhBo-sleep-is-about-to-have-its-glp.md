@@ -5,13 +5,13 @@ title: "Sleep Is About to Have Its GLP-1 Moment | Plain English"
 channel: Plain English with Derek Thompson
 url: "https://www.youtube.com/watch?v=vYXu-bLGhBo"
 watched_date: "2026-12-10"
-watched_at: "2026-12-10T23:58:48Z"
+watched_at: "2026-12-10T23:58:31Z"
 watch_count: 1
 duration_seconds: 3893
 source: youtube-history-browser
 added_date: ""
-history_label: Thursday
-history_order: 72
+history_label: Dec 10
+history_order: 89
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 3893

@@ -5,13 +5,13 @@ title: "Longevity Escape Velocity Explained | Ray Kurzweil, Peter Diamandis & Dr
 channel: Genius Network Highlights
 url: "https://www.youtube.com/watch?v=0i3xp4j_PEA"
 watched_date: "2026-12-14"
-watched_at: "2026-12-14T23:59:39Z"
+watched_at: "2026-12-14T23:59:22Z"
 watch_count: 1
 duration_seconds: 4006
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 21
+history_order: 38
 watched_at_precision: date-from-history-label
 watched_percent: 48
 estimated_watched_seconds: 401

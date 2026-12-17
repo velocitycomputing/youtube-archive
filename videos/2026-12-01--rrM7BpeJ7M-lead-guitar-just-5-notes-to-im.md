@@ -5,13 +5,13 @@ title: "LEAD GUITAR: Just 5 Notes To Improve Your Guitar Solos"
 channel: Rustys Guitar
 url: "https://www.youtube.com/watch?v=-rrM7BpeJ7M"
 watched_date: "2026-12-01"
-watched_at: "2026-12-01T23:56:40Z"
+watched_at: "2026-12-01T23:56:45Z"
 watch_count: 1
 duration_seconds: 847
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 1
-history_order: 200
+history_order: 195
 watched_at_precision: date-from-history-label
 watched_percent: 14
 estimated_watched_seconds: null

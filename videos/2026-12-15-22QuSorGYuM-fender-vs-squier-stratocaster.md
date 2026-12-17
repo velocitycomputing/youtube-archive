@@ -2,16 +2,16 @@
 record_id: "youtube:22QuSorGYuM"
 video_id: 22QuSorGYuM
 title: "Fender vs Squier Stratocaster: A Luthier's Honest Answer"
-channel: Marc-antoine Filippi
+channel: Marc-antoine Filippi and One Tone
 url: "https://www.youtube.com/watch?v=22QuSorGYuM"
 watched_date: "2026-12-15"
-watched_at: "2026-12-15T23:59:40Z"
+watched_at: "2026-12-15T23:59:23Z"
 watch_count: 1
 duration_seconds: 1152
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 20
+history_label: Tuesday
+history_order: 37
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
