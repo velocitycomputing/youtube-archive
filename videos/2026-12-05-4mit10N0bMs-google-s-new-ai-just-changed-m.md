@@ -5,13 +5,13 @@ title: Google’s New AI Just Changed Medicine Forever…
 channel: AI Copium
 url: "https://www.youtube.com/watch?v=4mit10N0bMs"
 watched_date: "2026-12-05"
-watched_at: "2026-12-05T23:57:19Z"
+watched_at: "2026-12-05T23:56:59Z"
 watch_count: 1
 duration_seconds: 622
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 5
-history_order: 161
+history_order: 181
 watched_at_precision: date-from-history-label
 watched_percent: 21
 estimated_watched_seconds: null

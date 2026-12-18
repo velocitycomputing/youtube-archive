@@ -5,13 +5,13 @@ title: "Trump ‘utterly isolated’ at G20: ‘Never in history’ has the US d
 channel: The Trump Report with Maddie Hale
 url: "https://www.youtube.com/watch?v=iTULzMs2YcE"
 watched_date: "2026-12-15"
-watched_at: "2026-12-15T23:59:48Z"
+watched_at: "2026-12-15T23:59:28Z"
 watch_count: 1
 duration_seconds: 1602
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 12
+history_label: Tuesday
+history_order: 32
 watched_at_precision: date-from-history-label
 watched_percent: 51
 estimated_watched_seconds: 817
