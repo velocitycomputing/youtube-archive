@@ -5,13 +5,13 @@ title: "Intermit.Tech #029 - Testing 24v power distribution for 5v LEDs"
 channel: Intermit.Tech
 url: "https://www.youtube.com/watch?v=mUm_WZsa7l4"
 watched_date: "2026-12-15"
-watched_at: "2026-12-15T23:59:50Z"
+watched_at: "2026-12-15T23:59:30Z"
 watch_count: 1
 duration_seconds: 9664
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 10
+history_label: Tuesday
+history_order: 30
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

@@ -5,13 +5,13 @@ title: Was My Epiphone ES-335 Worth It? Honest Review
 channel: intheblues
 url: "https://www.youtube.com/watch?v=cpP1E2MeeZE"
 watched_date: "2026-12-07"
-watched_at: "2026-12-07T23:57:56Z"
+watched_at: "2026-12-07T23:57:36Z"
 watch_count: 1
 duration_seconds: 602
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 7
-history_order: 124
+history_order: 144
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
