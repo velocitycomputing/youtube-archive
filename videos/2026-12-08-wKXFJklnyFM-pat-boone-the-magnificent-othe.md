@@ -5,13 +5,13 @@ title: "Pat Boone | The Magnificent Others with Billy Corgan"
 channel: The Magnificent Others with Billy Corgan
 url: "https://www.youtube.com/watch?v=wKXFJklnyFM"
 watched_date: "2026-12-08"
-watched_at: "2026-12-08T23:57:42Z"
+watched_at: "2026-12-08T23:57:22Z"
 watch_count: 1
 duration_seconds: 5626
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 8
-history_order: 138
+history_order: 158
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: AI Just Invented A New Theory Humans Missed For Centuries.
 channel: In the Loop AI and Yahoo Finance
 url: "https://www.youtube.com/watch?v=57ZQOJLQh0I"
 watched_date: "2026-12-09"
-watched_at: "2026-12-09T23:58:08Z"
+watched_at: "2026-12-09T23:57:48Z"
 watch_count: 1
 duration_seconds: 1023
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 9
-history_order: 112
+history_order: 132
 watched_at_precision: date-from-history-label
 watched_percent: 55
 estimated_watched_seconds: null

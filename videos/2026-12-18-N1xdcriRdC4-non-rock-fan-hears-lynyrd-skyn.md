@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:cmIFrc5_D5Q"
-video_id: cmIFrc5_D5Q
-title: "If I Started Over, This Is How I'd Get Past Beginner Guitar"
-channel: Dr. Andre Fludd
-url: "https://www.youtube.com/watch?v=cmIFrc5_D5Q"
-watched_date: "2026-12-17"
-watched_at: "2026-12-17T23:59:49Z"
+record_id: "youtube:N1xdcriRdC4"
+video_id: N1xdcriRdC4
+title: Non-Rock Fan Hears Lynyrd Skynyrd - Free Bird for the first time
+channel: POLO REACTS
+url: "https://www.youtube.com/watch?v=N1xdcriRdC4"
+watched_date: "2026-12-18"
+watched_at: "2026-12-18T23:59:46Z"
 watch_count: 1
-duration_seconds: 1345
+duration_seconds: 904
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 11
+history_order: 14
 watched_at_precision: date-from-history-label
-watched_percent: 47
+watched_percent: 27
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary
