@@ -1,0 +1,46 @@
+---
+record_id: "youtube:cmIFrc5_D5Q"
+video_id: cmIFrc5_D5Q
+title: "If I Started Over, This Is How I'd Get Past Beginner Guitar"
+channel: Dr. Andre Fludd
+url: "https://www.youtube.com/watch?v=cmIFrc5_D5Q"
+watched_date: "2026-12-19"
+watched_at: "2026-12-19T23:59:54Z"
+watch_count: 1
+duration_seconds: 1345
+source: youtube-history-browser
+added_date: ""
+history_label: Today
+history_order: 6
+watched_at_precision: date-from-history-label
+watched_percent: 50
+estimated_watched_seconds: null
+transcript_status: pending
+transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
+analysis_mode: health
+summary_source: none
+model_source: none
+summary_status: pending
+item_status: pending
+wealth_eligible: false
+summary_model: ""
+tagging_model: ""
+proposed_tags: []
+proposed_entities: []
+topic_concepts: []
+ournation_sections: []
+kev_confidence: null
+kev_calibrated: false
+assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
+---
+
+## Summary
+
+_Summary pending: the summarizer has not produced a summary for this video yet; a later run will replace this line._
+
+## Transcript
+
+(transcript not available)

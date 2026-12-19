@@ -5,13 +5,13 @@ title: This Might Be The Most Underrated Sandwich In America
 channel: Chef Billy Parisi
 url: "https://www.youtube.com/watch?v=JcF43SQ0B1M"
 watched_date: "2026-12-17"
-watched_at: "2026-12-17T23:59:50Z"
+watched_at: "2026-12-17T23:59:29Z"
 watch_count: 1
 duration_seconds: 610
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 10
+history_label: Thursday
+history_order: 31
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

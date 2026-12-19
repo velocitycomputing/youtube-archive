@@ -5,13 +5,13 @@ title: "The 10 Best Amps You'll Ever Plug Into (The \"Lifetime\" List)"
 channel: One Tone
 url: "https://www.youtube.com/watch?v=gsUa3NIgTsQ"
 watched_date: "2026-12-11"
-watched_at: "2026-12-11T23:58:40Z"
+watched_at: "2026-12-11T23:58:20Z"
 watch_count: 1
 duration_seconds: 1121
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 11
-history_order: 80
+history_order: 100
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
