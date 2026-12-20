@@ -5,13 +5,13 @@ title: The Strat I Make My Living With on Nashville’s Lower Broadway
 channel: Stephen Kelly Hunt
 url: "https://www.youtube.com/watch?v=PZsy4Znd8eg"
 watched_date: "2026-12-16"
-watched_at: "2026-12-16T23:59:13Z"
+watched_at: "2026-12-16T23:59:00Z"
 watch_count: 1
 duration_seconds: 1320
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 47
+history_order: 60
 watched_at_precision: date-from-history-label
 watched_percent: 11
 estimated_watched_seconds: null

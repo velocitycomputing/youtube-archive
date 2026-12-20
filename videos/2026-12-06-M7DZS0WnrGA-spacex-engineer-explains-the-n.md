@@ -5,13 +5,13 @@ title: "SpaceX Engineer Explains: The New Rules of Building With AI"
 channel: "Nate Herk | AI Automation"
 url: "https://www.youtube.com/watch?v=M7DZS0WnrGA"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:57:04Z"
+watched_at: "2026-12-06T23:56:51Z"
 watch_count: 1
 duration_seconds: 705
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 6
-history_order: 176
+history_order: 189
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

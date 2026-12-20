@@ -5,13 +5,13 @@ title: What Non-Guitarists Actually Want to Hear Us Play
 channel: Music is Win
 url: "https://www.youtube.com/watch?v=bck5SEZOjBk"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:58:35Z"
+watched_at: "2026-12-13T23:58:22Z"
 watch_count: 1
 duration_seconds: 819
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 85
+history_label: Dec 13
+history_order: 98
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

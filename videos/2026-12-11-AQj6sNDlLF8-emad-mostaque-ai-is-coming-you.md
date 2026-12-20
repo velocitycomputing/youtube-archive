@@ -5,13 +5,13 @@ title: "Emad Mostaque: AI is Coming! Your Job Has 500 Days Left!"
 channel: The Beyond Tomorrow Podcast with Julian Issa
 url: "https://www.youtube.com/watch?v=AQj6sNDlLF8"
 watched_date: "2026-12-11"
-watched_at: "2026-12-11T23:58:18Z"
+watched_at: "2026-12-11T23:58:05Z"
 watch_count: 1
 duration_seconds: 7920
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 11
-history_order: 102
+history_order: 115
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:drOg1MMECHI"
-video_id: drOg1MMECHI
-title: "Extended Interview: Anthropic CEO Dario Amodei"
-channel: 60 Minutes
-url: "https://www.youtube.com/watch?v=drOg1MMECHI"
-watched_date: "2026-12-18"
-watched_at: "2026-12-18T23:59:40Z"
+record_id: "youtube:7xIj4-L-ODM"
+video_id: 7xIj4-L-ODM
+title: Politics Chat, December 17, 2026
+channel: Heather Cox Richardson
+url: "https://www.youtube.com/watch?v=7xIj4-L-ODM"
+watched_date: "2026-12-19"
+watched_at: "2026-12-19T23:59:48Z"
 watch_count: 1
-duration_seconds: 4861
+duration_seconds: 2601
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 20
+history_order: 12
 watched_at_precision: date-from-history-label
-watched_percent: 94
+watched_percent: 10
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary

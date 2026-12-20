@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:xm8Z-S9QX1c"
-video_id: xm8Z-S9QX1c
-title: "AI Finishes Einstein's Work, Cures 200+ Diseases & Lets Us Talk to Elephants in 2027 | EP #323"
-channel: Peter H. Diamandis
-url: "https://www.youtube.com/watch?v=xm8Z-S9QX1c"
+record_id: "youtube:XO8pYmkLNj0"
+video_id: XO8pYmkLNj0
+title: "What Comes After Quantum Computing? | Conversations in Action"
+channel: Imagination in Action
+url: "https://www.youtube.com/watch?v=XO8pYmkLNj0"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:59Z"
+watched_at: "2026-12-19T23:59:55Z"
 watch_count: 1
-duration_seconds: 6298
+duration_seconds: 5788
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 1
+history_label: Yesterday
+history_order: 5
 watched_at_precision: date-from-history-label
-watched_percent: 100
+watched_percent: 10
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary

@@ -5,13 +5,13 @@ title: Non-Rock Fan Hears Lynyrd Skynyrd - Free Bird for the first time
 channel: POLO REACTS
 url: "https://www.youtube.com/watch?v=N1xdcriRdC4"
 watched_date: "2026-12-18"
-watched_at: "2026-12-18T23:59:46Z"
+watched_at: "2026-12-18T23:59:32Z"
 watch_count: 1
 duration_seconds: 904
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 14
+history_label: Friday
+history_order: 28
 watched_at_precision: date-from-history-label
 watched_percent: 27
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary
