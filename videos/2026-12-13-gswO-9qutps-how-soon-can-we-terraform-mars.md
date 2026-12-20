@@ -5,13 +5,13 @@ title: "How Soon Can We Terraform Mars? | Conversations in Action"
 channel: Imagination in Action
 url: "https://www.youtube.com/watch?v=gswO-9qutps"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:58:51Z"
+watched_at: "2026-12-13T23:58:38Z"
 watch_count: 1
 duration_seconds: 5001
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 69
+history_label: Dec 13
+history_order: 82
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: TheGigRig QuarterMaster Tips and Tricks
 channel: TheGigRig
 url: "https://www.youtube.com/watch?v=VptZROkptbg"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:58:48Z"
+watched_at: "2026-12-13T23:58:35Z"
 watch_count: 1
 duration_seconds: 936
 source: youtube-history-browser
 added_date: ""
-history_label: Sunday
-history_order: 72
+history_label: Dec 13
+history_order: 85
 watched_at_precision: date-from-history-label
 watched_percent: 22
 estimated_watched_seconds: null

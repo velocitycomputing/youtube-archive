@@ -5,13 +5,13 @@ title: What Rondé Barber Is Hearing About Bucky Irving’s Future
 channel: The Rondé Barber Show and WFLA News Channel 8
 url: "https://www.youtube.com/watch?v=t_QFH3HT5pE"
 watched_date: "2026-12-16"
-watched_at: "2026-12-16T23:59:20Z"
+watched_at: "2026-12-16T23:59:07Z"
 watch_count: 1
 duration_seconds: 867
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 40
+history_order: 53
 watched_at_precision: date-from-history-label
 watched_percent: 39
 estimated_watched_seconds: null
