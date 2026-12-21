@@ -5,13 +5,13 @@ title: "it's boring, but it will make you disgustingly consistent at guitar"
 channel: Wejam Improvisation
 url: "https://www.youtube.com/watch?v=qUeuUgZohXI"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:58:34Z"
+watched_at: "2026-12-13T23:58:18Z"
 watch_count: 1
 duration_seconds: 669
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 13
-history_order: 86
+history_order: 102
 watched_at_precision: date-from-history-label
 watched_percent: 16
 estimated_watched_seconds: null

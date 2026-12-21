@@ -5,13 +5,13 @@ title: Hillary Clinton on Why Trump Wants Putin to Succeed in Ukraine
 channel: "Jamie's List"
 url: "https://www.youtube.com/watch?v=a6mw4yHKXsU"
 watched_date: "2026-12-18"
-watched_at: "2026-12-18T23:59:28Z"
+watched_at: "2026-12-18T23:59:12Z"
 watch_count: 1
 duration_seconds: 4088
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 32
+history_order: 48
 watched_at_precision: date-from-history-label
 watched_percent: 42
 estimated_watched_seconds: 1717

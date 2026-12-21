@@ -5,13 +5,13 @@ title: "Why Stratocasters Aren't as Versatile as You Think"
 channel: Dylan Adams
 url: "https://www.youtube.com/watch?v=U4zWlpNvWF4"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:37Z"
+watched_at: "2026-12-19T23:59:21Z"
 watch_count: 1
 duration_seconds: 969
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 23
+history_label: Saturday
+history_order: 39
 watched_at_precision: date-from-history-label
 watched_percent: 23
 estimated_watched_seconds: null
