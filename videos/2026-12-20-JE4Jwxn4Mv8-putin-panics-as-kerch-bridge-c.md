@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:tzMUxsbK0SU"
-video_id: tzMUxsbK0SU
-title: "Greater Good Gathering 2026 - People vs AI by Jaron Lanier #AI #artificialintelligence"
-channel: Eric Schnurer
-url: "https://www.youtube.com/watch?v=tzMUxsbK0SU"
-watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:53Z"
+record_id: "youtube:JE4Jwxn4Mv8"
+video_id: JE4Jwxn4Mv8
+title: PUTIN PANICS AS KERCH BRIDGE CLOSES AMID ATTACK, CRIMEA IN TOTAL CHAOS! Breaking News The Enforcer
+channel: The Enforcer
+url: "https://www.youtube.com/watch?v=JE4Jwxn4Mv8"
+watched_date: "2026-12-20"
+watched_at: "2026-12-20T23:59:51Z"
 watch_count: 1
-duration_seconds: 2380
+duration_seconds: 13713
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 7
+history_order: 9
 watched_at_precision: date-from-history-label
-watched_percent: 10
+watched_percent: 100
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8

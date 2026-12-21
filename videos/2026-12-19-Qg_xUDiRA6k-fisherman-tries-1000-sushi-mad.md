@@ -5,13 +5,13 @@ title: Fisherman Tries $1000 Sushi Made From His Catch (CATCH & COOK)
 channel: Cantomando
 url: "https://www.youtube.com/watch?v=Qg_xUDiRA6k"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:56Z"
+watched_at: "2026-12-19T23:59:39Z"
 watch_count: 1
 duration_seconds: 1568
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 4
+history_label: Saturday
+history_order: 21
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

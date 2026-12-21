@@ -5,13 +5,13 @@ title: "Where AI Takes Us Next | Peter Diamandis, Ray Kurzweil & Dan Sullivan"
 channel: Genius Network Highlights
 url: "https://www.youtube.com/watch?v=L75ZRZXfRNQ"
 watched_date: "2026-12-18"
-watched_at: "2026-12-18T23:59:26Z"
+watched_at: "2026-12-18T23:59:10Z"
 watch_count: 1
 duration_seconds: 4995
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 34
+history_order: 50
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

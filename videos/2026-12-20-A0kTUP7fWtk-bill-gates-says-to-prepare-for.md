@@ -5,13 +5,13 @@ title: Bill Gates says to prepare for 20 years of tumultuous AI disruption
 channel: Decoder with Nilay Patel
 url: "https://www.youtube.com/watch?v=A0kTUP7fWtk"
 watched_date: "2026-12-20"
-watched_at: "2026-12-20T23:59:58Z"
+watched_at: "2026-12-20T23:59:41Z"
 watch_count: 1
 duration_seconds: 4264
 source: youtube-history-browser
 added_date: ""
-history_label: Today
-history_order: 2
+history_label: Yesterday
+history_order: 19
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

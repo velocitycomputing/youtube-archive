@@ -5,13 +5,13 @@ title: "Tendon Training: What Actually Changes in 7 Days, 30 Days, 1 Year"
 channel: The Movement System
 url: "https://www.youtube.com/watch?v=3uYDAcs2UUA"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:58:33Z"
+watched_at: "2026-12-13T23:58:17Z"
 watch_count: 1
 duration_seconds: 717
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 13
-history_order: 87
+history_order: 103
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 72
