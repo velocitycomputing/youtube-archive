@@ -5,13 +5,13 @@ title: "What Comes After Quantum Computing? | Conversations in Action"
 channel: Imagination in Action
 url: "https://www.youtube.com/watch?v=XO8pYmkLNj0"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:55Z"
+watched_at: "2026-12-19T23:59:17Z"
 watch_count: 1
 duration_seconds: 5788
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 5
+history_label: Saturday
+history_order: 43
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

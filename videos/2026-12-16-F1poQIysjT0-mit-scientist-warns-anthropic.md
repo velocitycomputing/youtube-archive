@@ -5,13 +5,13 @@ title: MIT Scientist Warns Anthropic Is Near Disaster
 channel: Future of Life Institute
 url: "https://www.youtube.com/watch?v=F1poQIysjT0"
 watched_date: "2026-12-16"
-watched_at: "2026-12-16T23:59:11Z"
+watched_at: "2026-12-16T23:58:34Z"
 watch_count: 1
 duration_seconds: 1208
 source: youtube-history-browser
 added_date: ""
 history_label: Wednesday
-history_order: 49
+history_order: 86
 watched_at_precision: date-from-history-label
 watched_percent: 30
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: "Google & Anthropic Will Merge, NVIDIA Collapses & Bitcoin Hits $200K in 
 channel: Peter H. Diamandis
 url: "https://www.youtube.com/watch?v=xm8Z-S9QX1c"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:45Z"
+watched_at: "2026-12-19T23:59:08Z"
 watch_count: 1
 duration_seconds: 6298
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 15
+history_label: Saturday
+history_order: 52
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 6298

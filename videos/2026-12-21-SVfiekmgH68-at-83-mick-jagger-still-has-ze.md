@@ -1,17 +1,17 @@
 ---
-record_id: "youtube:tzMUxsbK0SU"
-video_id: tzMUxsbK0SU
-title: "Greater Good Gathering 2026 - People vs AI by Jaron Lanier #AI #artificialintelligence"
-channel: Eric Schnurer
-url: "https://www.youtube.com/watch?v=tzMUxsbK0SU"
-watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:53Z"
+record_id: "youtube:SVfiekmgH68"
+video_id: SVfiekmgH68
+title: At 83, Mick Jagger Still Has ZERO Filter
+channel: "MacLaren's Booth"
+url: "https://www.youtube.com/watch?v=SVfiekmgH68"
+watched_date: "2026-12-21"
+watched_at: "2026-12-21T23:59:41Z"
 watch_count: 1
-duration_seconds: 2380
+duration_seconds: 721
 source: youtube-history-browser
 added_date: ""
 history_label: Yesterday
-history_order: 7
+history_order: 19
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,8 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
 status: new
 routed_to: null
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
 ---
 
 ## Summary

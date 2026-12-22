@@ -5,13 +5,13 @@ title: "Don't Train the Model, Evolve the Harness"
 channel: Hugging Face
 url: "https://www.youtube.com/watch?v=yZS9o1nhwBw"
 watched_date: "2026-12-06"
-watched_at: "2026-12-06T23:56:52Z"
+watched_at: "2026-12-06T23:56:45Z"
 watch_count: 1
 duration_seconds: 959
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 6
-history_order: 188
+history_order: 195
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
