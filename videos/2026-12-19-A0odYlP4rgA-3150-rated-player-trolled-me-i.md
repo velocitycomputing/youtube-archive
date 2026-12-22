@@ -5,13 +5,13 @@ title: 3150 Rated Player TROLLED Me Into Thinking He’s a Beginner
 channel: Anna Cramling
 url: "https://www.youtube.com/watch?v=A0odYlP4rgA"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:43Z"
+watched_at: "2026-12-19T23:59:06Z"
 watch_count: 1
 duration_seconds: 772
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 17
+history_label: Saturday
+history_order: 54
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

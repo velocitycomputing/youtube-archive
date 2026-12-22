@@ -4,16 +4,16 @@ video_id: dQYKcjvXhIY
 title: "Please Don't Die In The Next 5 Years"
 channel: "There's An AI For That"
 url: "https://www.youtube.com/watch?v=dQYKcjvXhIY"
-watched_date: "2026-11-27"
-watched_at: "2026-11-27T23:56:59Z"
+watched_date: "2026-12-21"
+watched_at: "2026-12-21T23:59:52Z"
 watch_count: 1
 duration_seconds: 1206
 source: youtube-history-browser
 added_date: ""
-history_label: Nov 27
-history_order: 181
+history_label: Yesterday
+history_order: 8
 watched_at_precision: date-from-history-label
-watched_percent: 100
+watched_percent: 10
 estimated_watched_seconds: 1206
 transcript_status: fetched
 transcript_content_hash: 09bd44b002cb7507cdd591227615b3cf751373531a3c326207678f4ce9d429e8

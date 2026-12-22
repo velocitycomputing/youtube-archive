@@ -5,13 +5,13 @@ title: "I had all my gear stolen... | Friday Fretworks"
 channel: Chris Buck
 url: "https://www.youtube.com/watch?v=ierAhr6XjuM"
 watched_date: "2026-12-12"
-watched_at: "2026-12-12T23:58:13Z"
+watched_at: "2026-12-12T23:57:37Z"
 watch_count: 1
 duration_seconds: 1164
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 12
-history_order: 107
+history_order: 143
 watched_at_precision: date-from-history-label
 watched_percent: 79
 estimated_watched_seconds: null

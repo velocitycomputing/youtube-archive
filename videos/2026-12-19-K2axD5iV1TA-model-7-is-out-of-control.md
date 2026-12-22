@@ -5,13 +5,13 @@ title: Model 7 is out of control...
 channel: Wes Roth
 url: "https://www.youtube.com/watch?v=K2axD5iV1TA"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:51Z"
+watched_at: "2026-12-19T23:59:14Z"
 watch_count: 1
 duration_seconds: 2239
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 9
+history_label: Saturday
+history_order: 46
 watched_at_precision: date-from-history-label
 watched_percent: 17
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

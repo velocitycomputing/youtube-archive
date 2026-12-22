@@ -5,13 +5,13 @@ title: "Anthony Bourdain | The Oyster"
 channel: Sevroom
 url: "https://www.youtube.com/watch?v=VSIgIGDoR-o"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:39Z"
+watched_at: "2026-12-19T23:59:02Z"
 watch_count: 1
 duration_seconds: 1342
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 21
+history_label: Saturday
+history_order: 58
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null
