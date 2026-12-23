@@ -5,13 +5,13 @@ title: "Bourdain Goes Back to Where All His Addictions Started | Anthony Bourdai
 channel: Anthony Bourdain Parts Unknown
 url: "https://www.youtube.com/watch?v=FFgo3Mi2CxU"
 watched_date: "2026-12-20"
-watched_at: "2026-12-20T23:59:26Z"
+watched_at: "2026-12-20T23:59:24Z"
 watch_count: 1
 duration_seconds: 1981
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 34
+history_order: 36
 watched_at_precision: date-from-history-label
 watched_percent: 15
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

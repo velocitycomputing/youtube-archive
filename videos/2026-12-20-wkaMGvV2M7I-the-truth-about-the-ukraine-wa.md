@@ -5,13 +5,13 @@ title: The Truth About the Ukraine War That No One Is Talking About
 channel: "Pyotr Kurzin | Geopolitics"
 url: "https://www.youtube.com/watch?v=wkaMGvV2M7I"
 watched_date: "2026-12-20"
-watched_at: "2026-12-20T23:59:23Z"
+watched_at: "2026-12-20T23:59:21Z"
 watch_count: 1
 duration_seconds: 1942
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 37
+history_order: 39
 watched_at_precision: date-from-history-label
 watched_percent: 33
 estimated_watched_seconds: 641

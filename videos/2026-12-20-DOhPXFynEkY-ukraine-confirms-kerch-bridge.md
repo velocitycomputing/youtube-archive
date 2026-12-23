@@ -5,13 +5,13 @@ title: Ukraine CONFIRMS Kerch Bridge’s Final Destination WILL BE Bottom of the
 channel: Greg Terry Experience
 url: "https://www.youtube.com/watch?v=DOhPXFynEkY"
 watched_date: "2026-12-20"
-watched_at: "2026-12-20T23:59:29Z"
+watched_at: "2026-12-20T23:59:27Z"
 watch_count: 1
 duration_seconds: 1157
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 31
+history_order: 33
 watched_at_precision: date-from-history-label
 watched_percent: 15
 estimated_watched_seconds: 174

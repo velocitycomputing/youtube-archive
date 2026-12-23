@@ -5,13 +5,13 @@ title: Kerch Bridge Under Attack AGAIN — How It Unfolded in Real Time
 channel: Professor Gerdes Explains 🇺🇦
 url: "https://www.youtube.com/watch?v=Ia7c2EzeyGw"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:19Z"
+watched_at: "2026-12-19T23:59:17Z"
 watch_count: 1
 duration_seconds: 726
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 41
+history_order: 43
 watched_at_precision: date-from-history-label
 watched_percent: 22
 estimated_watched_seconds: 160

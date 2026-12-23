@@ -5,13 +5,13 @@ title: "The full Bill Gates interview: the AI risks no government is ready for |
 channel: The Economist
 url: "https://www.youtube.com/watch?v=AMhMZsPBm-g"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:58:04Z"
+watched_at: "2026-12-13T23:58:02Z"
 watch_count: 1
 duration_seconds: 4073
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 13
-history_order: 116
+history_order: 118
 watched_at_precision: date-from-history-label
 watched_percent: 94
 estimated_watched_seconds: null

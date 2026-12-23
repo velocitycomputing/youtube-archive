@@ -5,13 +5,13 @@ title: Why Putin is Testing NATO’s Eastern Flank
 channel: Geopolitical Futures
 url: "https://www.youtube.com/watch?v=t8eUUJiw3FQ"
 watched_date: "2026-12-11"
-watched_at: "2026-12-11T23:57:32Z"
+watched_at: "2026-12-11T23:57:30Z"
 watch_count: 1
 duration_seconds: 1770
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 11
-history_order: 148
+history_order: 150
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 177
