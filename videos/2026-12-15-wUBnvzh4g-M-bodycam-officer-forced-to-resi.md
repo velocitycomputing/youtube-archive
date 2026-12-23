@@ -5,13 +5,13 @@ title: "BODYCAM: Officer Forced to Resign After Tasing & Arrest of 70 Year Old W
 channel: "Oklahoma's Own"
 url: "https://www.youtube.com/watch?v=wUBnvzh4g-M"
 watched_date: "2026-12-15"
-watched_at: "2026-12-15T23:58:14Z"
+watched_at: "2026-12-15T23:58:12Z"
 watch_count: 1
 duration_seconds: 1193
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 15
-history_order: 106
+history_order: 108
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

@@ -5,13 +5,13 @@ title: The Open Source Internet Is Here
 channel: Data Slayer
 url: "https://www.youtube.com/watch?v=5vbl5FL-nsI"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:54Z"
+watched_at: "2026-12-21T23:59:52Z"
 watch_count: 1
 duration_seconds: 3542
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 6
+history_label: Monday
+history_order: 8
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null
@@ -27,14 +27,14 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_domain: other
-status: new
-routed_to: null
 topic_concepts: []
 ournation_sections: []
 kev_confidence: null
 kev_calibrated: false
 assignment_status: "abstained"
+topic_domain: other
+status: new
+routed_to: null
 ---
 
 ## Summary

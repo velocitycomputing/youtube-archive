@@ -5,13 +5,13 @@ title: "Please Don't Die In The Next 5 Years"
 channel: "There's An AI For That"
 url: "https://www.youtube.com/watch?v=dQYKcjvXhIY"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:52Z"
+watched_at: "2026-12-21T23:59:50Z"
 watch_count: 1
 duration_seconds: 1206
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 8
+history_label: Monday
+history_order: 10
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 1206

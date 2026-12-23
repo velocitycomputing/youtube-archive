@@ -5,13 +5,13 @@ title: "Trump and His Cabinet || Peter Zeihan"
 channel: Zeihan on Geopolitics
 url: "https://www.youtube.com/watch?v=DyIwt3c73CE"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:34Z"
+watched_at: "2026-12-21T23:59:32Z"
 watch_count: 1
 duration_seconds: 871
 source: youtube-history-browser
 added_date: ""
-history_label: Yesterday
-history_order: 26
+history_label: Monday
+history_order: 28
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 871

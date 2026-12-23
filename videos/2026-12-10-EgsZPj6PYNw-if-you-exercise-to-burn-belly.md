@@ -5,13 +5,13 @@ title: If YOU Exercise To Burn Belly Fat, You NEED To See This
 channel: The Diary Of A CEO Clips
 url: "https://www.youtube.com/watch?v=EgsZPj6PYNw"
 watched_date: "2026-12-10"
-watched_at: "2026-12-10T23:57:22Z"
+watched_at: "2026-12-10T23:57:21Z"
 watch_count: 1
 duration_seconds: 1208
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 10
-history_order: 158
+history_order: 159
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 121
