@@ -5,13 +5,13 @@ title: OpenAI Just Changed How We Use AI Forever
 channel: "Nate Herk | AI Automation"
 url: "https://www.youtube.com/watch?v=cBf_vImVP10"
 watched_date: "2026-12-18"
-watched_at: "2026-12-18T23:58:54Z"
+watched_at: "2026-12-18T23:58:50Z"
 watch_count: 1
 duration_seconds: 947
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 66
+history_order: 70
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

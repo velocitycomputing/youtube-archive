@@ -5,13 +5,13 @@ title: Why Mid Tier Amps Don’t Make Sense
 channel: Kevin Nickens
 url: "https://www.youtube.com/watch?v=Ff_PaE_YTeE"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:54Z"
+watched_at: "2026-12-21T23:59:50Z"
 watch_count: 1
 duration_seconds: 1367
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 6
+history_order: 10
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

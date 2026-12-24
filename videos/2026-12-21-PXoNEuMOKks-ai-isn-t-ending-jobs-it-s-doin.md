@@ -5,13 +5,13 @@ title: "AI Isn't Ending Jobs. It's Doing Something Weirder."
 channel: Technosophy
 url: "https://www.youtube.com/watch?v=PXoNEuMOKks"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:49Z"
+watched_at: "2026-12-21T23:59:45Z"
 watch_count: 1
 duration_seconds: 1435
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 11
+history_order: 15
 watched_at_precision: date-from-history-label
 watched_percent: 54
 estimated_watched_seconds: null

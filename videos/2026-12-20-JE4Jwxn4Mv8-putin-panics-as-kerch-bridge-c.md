@@ -5,13 +5,13 @@ title: PUTIN PANICS AS KERCH BRIDGE CLOSES AMID ATTACK, CRIMEA IN TOTAL CHAOS! B
 channel: The Enforcer
 url: "https://www.youtube.com/watch?v=JE4Jwxn4Mv8"
 watched_date: "2026-12-20"
-watched_at: "2026-12-20T23:59:28Z"
+watched_at: "2026-12-20T23:59:24Z"
 watch_count: 1
 duration_seconds: 13713
 source: youtube-history-browser
 added_date: ""
 history_label: Sunday
-history_order: 32
+history_order: 36
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 13713

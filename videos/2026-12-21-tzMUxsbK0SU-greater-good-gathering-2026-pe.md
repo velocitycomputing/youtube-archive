@@ -5,13 +5,13 @@ title: "Greater Good Gathering 2026 - People vs AI by Jaron Lanier #AI #artifici
 channel: Eric Schnurer
 url: "https://www.youtube.com/watch?v=tzMUxsbK0SU"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:31Z"
+watched_at: "2026-12-21T23:59:27Z"
 watch_count: 1
 duration_seconds: 2380
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 29
+history_order: 33
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

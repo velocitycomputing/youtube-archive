@@ -5,13 +5,13 @@ title: Politics Chat, December 17, 2026
 channel: Heather Cox Richardson
 url: "https://www.youtube.com/watch?v=7xIj4-L-ODM"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:09Z"
+watched_at: "2026-12-19T23:59:05Z"
 watch_count: 1
 duration_seconds: 2601
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 51
+history_order: 55
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 260
