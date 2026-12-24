@@ -5,13 +5,13 @@ title: "Sebastian Bach | The Magnificent Others with Billy Corgan"
 channel: The Magnificent Others with Billy Corgan
 url: "https://www.youtube.com/watch?v=JKCtVg7D62M"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:10Z"
+watched_at: "2026-12-19T23:59:06Z"
 watch_count: 1
 duration_seconds: 6452
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 50
+history_order: 54
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

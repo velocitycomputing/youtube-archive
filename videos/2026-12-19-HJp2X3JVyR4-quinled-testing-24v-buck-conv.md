@@ -5,13 +5,13 @@ title: 💡QuinLED💡 Testing 24v Buck Converters for 5v LEDs (ws2812b, sk6812)
 channel: Intermit.Tech
 url: "https://www.youtube.com/watch?v=HJp2X3JVyR4"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:58:56Z"
+watched_at: "2026-12-19T23:58:52Z"
 watch_count: 1
 duration_seconds: 1318
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 64
+history_order: 68
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

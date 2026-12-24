@@ -5,13 +5,13 @@ title: "Ex Trump Adviser Fiona Hill Drops Bombshell, Reveals Why US President Wo
 channel: CRUX
 url: "https://www.youtube.com/watch?v=GNg28i3HBGQ"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:33Z"
+watched_at: "2026-12-21T23:59:29Z"
 watch_count: 1
 duration_seconds: 2357
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 27
+history_order: 31
 watched_at_precision: date-from-history-label
 watched_percent: 15
 estimated_watched_seconds: 354

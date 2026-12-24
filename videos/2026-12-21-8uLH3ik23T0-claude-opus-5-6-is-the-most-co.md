@@ -5,13 +5,13 @@ title: Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used
 channel: Matthew Berman
 url: "https://www.youtube.com/watch?v=8uLH3ik23T0"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:47Z"
+watched_at: "2026-12-21T23:59:43Z"
 watch_count: 1
 duration_seconds: 1119
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 13
+history_order: 17
 watched_at_precision: date-from-history-label
 watched_percent: 50
 estimated_watched_seconds: null

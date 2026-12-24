@@ -5,13 +5,13 @@ title: "AI Will Replace Millions of Jobs. Here's What Happens Next ft. Peter Dia
 channel: Joe Polish
 url: "https://www.youtube.com/watch?v=REYOh4BJbbg"
 watched_date: "2026-12-18"
-watched_at: "2026-12-18T23:58:48Z"
+watched_at: "2026-12-18T23:58:44Z"
 watch_count: 1
 duration_seconds: 4154
 source: youtube-history-browser
 added_date: ""
 history_label: Friday
-history_order: 72
+history_order: 76
 watched_at_precision: date-from-history-label
 watched_percent: 91
 estimated_watched_seconds: null
