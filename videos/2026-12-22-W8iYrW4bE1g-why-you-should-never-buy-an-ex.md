@@ -5,13 +5,13 @@ title: Why You Should Never Buy An Expensive Electric Guitar Amp
 channel: Six Strings and Guitar Assembly
 url: "https://www.youtube.com/watch?v=W8iYrW4bE1g"
 watched_date: "2026-12-22"
-watched_at: "2026-12-22T23:59:52Z"
+watched_at: "2026-12-22T23:59:47Z"
 watch_count: 1
 duration_seconds: 1219
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 8
+history_order: 13
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

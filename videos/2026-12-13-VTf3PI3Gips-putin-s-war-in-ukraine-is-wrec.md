@@ -5,13 +5,13 @@ title: "Putin's war in Ukraine is wrecking Russia | The Economist"
 channel: The Economist
 url: "https://www.youtube.com/watch?v=VTf3PI3Gips"
 watched_date: "2026-12-13"
-watched_at: "2026-12-13T23:57:55Z"
+watched_at: "2026-12-13T23:57:50Z"
 watch_count: 1
 duration_seconds: 602
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 13
-history_order: 125
+history_order: 130
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 602

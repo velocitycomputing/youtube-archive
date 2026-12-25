@@ -5,13 +5,13 @@ title: "Incredibly Popular Peptide Regrew 'Irreplaceable' Cartilage"
 channel: Dr Brad Stanfield
 url: "https://www.youtube.com/watch?v=JM1he4pHzpw"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:41Z"
+watched_at: "2026-12-21T23:59:36Z"
 watch_count: 1
 duration_seconds: 714
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 19
+history_order: 24
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: 714

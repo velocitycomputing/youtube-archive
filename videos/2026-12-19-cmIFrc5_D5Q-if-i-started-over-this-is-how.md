@@ -5,13 +5,13 @@ title: "If I Started Over, This Is How I'd Get Past Beginner Guitar"
 channel: Dr. Andre Fludd
 url: "https://www.youtube.com/watch?v=cmIFrc5_D5Q"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:58:57Z"
+watched_at: "2026-12-19T23:58:52Z"
 watch_count: 1
 duration_seconds: 1345
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 63
+history_order: 68
 watched_at_precision: date-from-history-label
 watched_percent: 50
 estimated_watched_seconds: null
