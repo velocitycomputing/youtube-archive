@@ -5,13 +5,13 @@ title: Anthropic Is WAY Further Ahead Than We Thought
 channel: Matthew Berman
 url: "https://www.youtube.com/watch?v=ykamGE8Eghg"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:47Z"
+watched_at: "2026-12-21T23:59:42Z"
 watch_count: 1
 duration_seconds: 1125
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 13
+history_order: 18
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

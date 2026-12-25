@@ -5,13 +5,13 @@ title: "It's FINALLY COLLAPSING… Russia's END Is Near!"
 channel: The Military Show
 url: "https://www.youtube.com/watch?v=2CHc8_ghE2s"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:39Z"
+watched_at: "2026-12-21T23:59:34Z"
 watch_count: 1
 duration_seconds: 1027
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 21
+history_order: 26
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: 103

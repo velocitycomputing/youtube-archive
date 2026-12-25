@@ -1,19 +1,19 @@
 ---
-record_id: "youtube:M-2o9YhXp-E"
-video_id: M-2o9YhXp-E
-title: "This Is How Robots Will Outnumber Humans - It's Closer Than You Think | Larkin, Diamandis & Polish"
-channel: Genius Network Highlights
-url: "https://www.youtube.com/watch?v=M-2o9YhXp-E"
-watched_date: "2026-12-16"
-watched_at: "2026-12-16T23:58:30Z"
+record_id: "youtube:uP87-22ChPQ"
+video_id: uP87-22ChPQ
+title: "Why Putin might attack NATO even if he can't win"
+channel: Anders Puck Nielsen
+url: "https://www.youtube.com/watch?v=uP87-22ChPQ"
+watched_date: "2026-12-24"
+watched_at: "2026-12-24T23:59:58Z"
 watch_count: 1
-duration_seconds: 3631
+duration_seconds: 940
 source: youtube-history-browser
 added_date: ""
-history_label: Dec 16
-history_order: 90
+history_label: Yesterday
+history_order: 2
 watched_at_precision: date-from-history-label
-watched_percent: 54
+watched_percent: 85
 estimated_watched_seconds: null
 transcript_status: pending
 transcript_content_hash: 3b32d3453a672c23b274f3762e1dbd6e73d636f62136443fb5476a9fb727a0b8
@@ -27,12 +27,6 @@ summary_model: ""
 tagging_model: ""
 proposed_tags: []
 proposed_entities: []
-topic_concepts: []
-ournation_sections: []
-kev_confidence: null
-kev_calibrated: false
-assignment_status: "abstained"
-topic_domain: other
 status: new
 routed_to: null
 ---

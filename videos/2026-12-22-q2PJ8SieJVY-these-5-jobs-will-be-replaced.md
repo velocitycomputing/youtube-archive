@@ -5,13 +5,13 @@ title: "\"These 5 Jobs Will Be Replaced By AI First!\" - Microsoft Founder WARNS
 channel: Neuraline
 url: "https://www.youtube.com/watch?v=q2PJ8SieJVY"
 watched_date: "2026-12-22"
-watched_at: "2026-12-22T23:59:51Z"
+watched_at: "2026-12-22T23:59:46Z"
 watch_count: 1
 duration_seconds: 2377
 source: youtube-history-browser
 added_date: ""
 history_label: Tuesday
-history_order: 9
+history_order: 14
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

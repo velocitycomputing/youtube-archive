@@ -5,13 +5,13 @@ title: Breaking Down Every Playoff Contenders Playoff Pathway after Week 15
 channel: Jackson Krueger Sports
 url: "https://www.youtube.com/watch?v=EgnZ8M_ySAE"
 watched_date: "2026-12-21"
-watched_at: "2026-12-21T23:59:49Z"
+watched_at: "2026-12-21T23:59:44Z"
 watch_count: 1
 duration_seconds: 1415
 source: youtube-history-browser
 added_date: ""
 history_label: Monday
-history_order: 11
+history_order: 16
 watched_at_precision: date-from-history-label
 watched_percent: 10
 estimated_watched_seconds: null

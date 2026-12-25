@@ -5,13 +5,13 @@ title: The 7 Most Overrated Electric Guitars Of All Time (Everyone LIED To You)
 channel: Guitar Assembly
 url: "https://www.youtube.com/watch?v=jGQGal_1Cz8"
 watched_date: "2026-12-16"
-watched_at: "2026-12-16T23:58:23Z"
+watched_at: "2026-12-16T23:58:18Z"
 watch_count: 1
 duration_seconds: 1304
 source: youtube-history-browser
 added_date: ""
 history_label: Dec 16
-history_order: 97
+history_order: 102
 watched_at_precision: date-from-history-label
 watched_percent: 100
 estimated_watched_seconds: null

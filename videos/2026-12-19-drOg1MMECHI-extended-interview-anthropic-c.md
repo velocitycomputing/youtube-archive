@@ -5,13 +5,13 @@ title: "Extended Interview: Anthropic CEO Dario Amodei"
 channel: 60 Minutes
 url: "https://www.youtube.com/watch?v=drOg1MMECHI"
 watched_date: "2026-12-19"
-watched_at: "2026-12-19T23:59:07Z"
+watched_at: "2026-12-19T23:59:02Z"
 watch_count: 1
 duration_seconds: 4861
 source: youtube-history-browser
 added_date: ""
 history_label: Saturday
-history_order: 53
+history_order: 58
 watched_at_precision: date-from-history-label
 watched_percent: 48
 estimated_watched_seconds: null
